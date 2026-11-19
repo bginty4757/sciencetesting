@@ -227,6 +227,14 @@
         </a>
       </div>
 
+      <p class="plist-label">Or quiz one unit at a time</p>
+      <div class="study-nav">
+        ${TOPICS.map(
+          (t) =>
+            `<a class="chip" href="#/quiz?t=${t.id}">${esc(t.title)}</a>`
+        ).join("")}
+      </div>
+
       <div class="btn-row">
         <a class="btn btn-primary" href="#/quiz">Start a practice quiz</a>
         <a class="btn" href="#/study">Read the units first</a>
@@ -332,6 +340,7 @@
               )}</a>`
             : `<a class="btn btn-primary" href="#/quiz">Take the practice quiz</a>`
         }
+        <a class="btn" href="#/quiz?t=${t.id}">Quiz me on this unit</a>
         <a class="btn" href="#/cards?t=${t.id}">Flashcards for this unit</a>
       </div>
     `;
@@ -416,35 +425,63 @@
   let qResults = [];
   let qLocked = false;
 
+  let qLabel = "Practice quiz";
+  let qScope = "";          // topic id when quizzing one unit, else ""
+
   function quiz(params) {
     const mode = params.get("mode");
-    const pool = mode === "missed" ? missedQuestions() : QUESTIONS;
+    const topic = params.get("t");
 
-    if (mode === "missed" && pool.length === 0) {
+    let pool, label;
+    if (mode === "missed") {
+      pool = missedQuestions();
+      label = "Retry missed questions";
+    } else if (topic && topicById(topic)) {
+      pool = QUESTIONS.filter((q) => q.topic === topic);
+      label = topicTitle(topic);
+    } else {
+      pool = QUESTIONS;
+      label = "Practice quiz";
+    }
+
+    if (pool.length === 0) {
       view.innerHTML = `
         <div class="sechead"><h2>Practice quiz</h2></div>
         <div class="empty">
-          <p>Nothing to retry — you haven't missed anything yet.</p>
+          <p>${
+            mode === "missed"
+              ? "Nothing to retry — you haven't missed anything yet."
+              : "No questions in this unit yet."
+          }</p>
           <a class="btn btn-primary" href="#/quiz">Take a full quiz</a>
         </div>`;
       return;
     }
 
+    qLabel = label;
+    qScope = mode === "missed" ? "missed" : topic && topicById(topic) ? topic : "";
     qSet = buildQuiz(pool, Math.min(QUIZ_LENGTH, pool.length));
     qAt = 0;
     qResults = [];
     qLocked = false;
-    paintQuestion(mode === "missed");
+    paintQuestion();
   }
 
-  function paintQuestion(isRetry) {
+  // Where "take another" should go, so a unit quiz re-deals from the same unit.
+  function sameScopeHash() {
+    if (qScope === "missed") return "#/quiz?mode=missed";
+    if (qScope) return "#/quiz?t=" + qScope;
+    return "#/quiz";
+  }
+
+  function paintQuestion() {
     const q = qSet[qAt];
     const pct = (qAt / qSet.length) * 100;
 
     view.innerHTML = `
       <div class="sechead">
-        <h2>${isRetry ? "Retry missed questions" : "Practice quiz"}</h2>
-        <span class="side">${qSet.length} questions</span>
+        <h2>${esc(qLabel)}</h2>
+        <span class="side">${qSet.length} question${qSet.length === 1 ? "" : "s"}</span>
       </div>
 
       <div class="quiz-head">
@@ -469,11 +506,11 @@
     `;
 
     document.querySelectorAll(".opt").forEach((b) => {
-      b.onclick = () => answer(parseInt(b.dataset.i, 10), isRetry);
+      b.onclick = () => answer(parseInt(b.dataset.i, 10));
     });
   }
 
-  function answer(choice, isRetry) {
+  function answer(choice) {
     if (qLocked) return;
     qLocked = true;
 
@@ -508,7 +545,7 @@
       } else {
         qAt++;
         qLocked = false;
-        paintQuestion(isRetry);
+        paintQuestion();
       }
     };
     go.focus();
@@ -564,22 +601,26 @@
       }
 
       <div class="btn-row">
-        <a class="btn btn-primary" href="#/quiz" id="again">Take another quiz</a>
+        <a class="btn btn-primary" href="${sameScopeHash()}" id="again">${
+      qScope && qScope !== "missed" ? "Another " + esc(qLabel) + " quiz" : "Take another quiz"
+    }</a>
         ${
           missed.length
             ? `<a class="btn" href="#/quiz?mode=missed">Retry just the misses</a>`
             : ""
         }
+        ${qScope && qScope !== "missed" ? `<a class="btn" href="#/quiz">Quiz all units</a>` : ""}
         <a class="btn" href="#/progress">See progress</a>
       </div>
     `;
 
     // Same hash twice in a row won't fire hashchange, so rebuild by hand.
     const again = document.getElementById("again");
+    const target = sameScopeHash();
     again.onclick = (e) => {
       e.preventDefault();
-      if (location.hash === "#/quiz") quiz(new URLSearchParams());
-      else location.hash = "#/quiz";
+      if (location.hash === target) quiz(new URLSearchParams(target.split("?")[1] || ""));
+      else location.hash = target;
     };
   }
 

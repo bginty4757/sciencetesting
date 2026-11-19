@@ -11,6 +11,11 @@ Static site, no build step, no dependencies.
 4. Newton's Second Law — F = ma, falling objects, weight
 5. Resistance, Stress & Pressure
 6. Chapter 4 Review — the review sheets worked through
+7. Newton's Third Law & Momentum
+8. The Law of Gravitation
+
+The quiz can run across all units (`#/quiz`) or on a single unit
+(`#/quiz?t=<topic id>`), linked from the home page and each study page.
 
 ---
 

@@ -691,6 +691,186 @@ const TOPICS = [
         }
       }
     ]
+  },
+
+  /* ---------------------------------------------------------------- */
+  {
+    id: "third-law",
+    title: "Newton's Third Law & Momentum",
+    blurb: "Forces always come in pairs — and what makes a moving object hard to stop.",
+    sections: [
+      {
+        heading: "Opposite forces",
+        body: [
+          "When an object applies a force on another object, the second object applies a force of the same size on the first object. And when an object exerts a force on another object, the second object exerts a force on the first object in the opposite direction.",
+          "Those two sentences are the whole idea: equal in size, opposite in direction. Every force in the universe works this way — there is no such thing as a lone force acting by itself."
+        ],
+        callout: "Same size, opposite direction. Always both."
+      },
+      {
+        heading: "Newton's third law of motion",
+        body: [
+          "According to Newton's third law of motion, when one object applies a force on a second object, the second object applies an equal force in the opposite direction on the first object.",
+          "Any time a person pushes against a stationary object, the object exerts an equal and opposite force on the person. Lean on a wall and the wall leans back on you with exactly the same force. That sounds strange until you remember the wall doesn't have to do anything active — the force appears simply because you pushed.",
+          "The short version people memorize is \"for every action there is an equal and opposite reaction,\" but say the long version on a test. It names which object each force acts on, and that is the part that earns the marks."
+        ],
+        law: true,
+        callout: "The wall pushes back just as hard as you push on it."
+      },
+      {
+        heading: "Force pairs, and why they don't cancel",
+        body: [
+          "A force pair is the forces that two objects apply to each other. The forces in a force pair are equal in strength and act in opposite directions.",
+          "So why doesn't everything just cancel out and stay still? Because each force acts on a different object. That is the single most important sentence in this lesson.",
+          "Balanced forces — the ones from unit 3 that cancel — both act on the same object. A book on a table has gravity pulling it down and the table pushing it up, both acting on the book, so the book stays put. A force pair is different: you push the wall, the wall pushes you. One force is on the wall, the other is on you. They can't cancel because they aren't acting on the same thing.",
+          "Written out fully: for every action force, there is a reaction force that is equal in size but opposite in direction of the action force."
+        ],
+        terms: [
+          { term: "Force pair", def: "The two forces that two objects apply to each other — equal in strength, opposite in direction, acting on different objects." }
+        ],
+        compare: {
+          left: { label: "Balanced forces", points: ["Both act on the SAME object", "They cancel out", "Net force is zero", "Book on a table: gravity down, table up"] },
+          right: { label: "A force pair", points: ["Each acts on a DIFFERENT object", "They never cancel", "Each object feels its own force", "You push the wall, the wall pushes you"] }
+        },
+        callout: "Force pairs don't cancel because the two forces act on two different objects."
+      },
+      {
+        heading: "Using the third law",
+        body: [
+          "When you push against an object, the force you apply is called the action force. Newton's third law establishes that the object you push on applies an equal and opposite reaction force against you.",
+          "So what makes anything move at all? According to Newton's second law of motion, when the reaction force results in an unbalanced force, there is a net force, and the object accelerates.",
+          "Swimming is the clearest example. You push the water backward — that's the action force. The water pushes you forward with an equal force — that's the reaction. The water goes backward and you go forward, because the two forces act on two different things."
+        ],
+        list: {
+          label: "Action and reaction in everyday life",
+          items: [
+            "A swimmer pushes water backward; the water pushes the swimmer forward.",
+            "A rocket pushes exhaust gas downward; the gas pushes the rocket upward.",
+            "You push down on the ground when you walk; the ground pushes you forward.",
+            "A bat pushes on a ball; the ball pushes back on the bat just as hard."
+          ]
+        },
+        callout: "Action force is what you apply. Reaction force is what pushes back on you."
+      },
+      {
+        heading: "Momentum",
+        body: [
+          "Momentum is a measure of how hard it is to stop a moving object. Momentum is the product of an object's mass and its velocity.",
+          "Written as a formula: momentum = mass × velocity, or p = m · v. Mass is in kilograms and velocity is in m/s, so momentum comes out in kg·m/s.",
+          "Be careful with the first word. It is mass, not weight — the same distinction from unit 2. Weight is a force measured in newtons; mass is the quantity of matter in kilograms, and that is what goes into the momentum formula.",
+          "A 1000 kg car travelling at 20 m/s has a momentum of 20,000 kg·m/s. A 2000 kg truck moving at only 10 m/s has exactly the same momentum — twice the mass, half the speed. Either one is equally hard to stop."
+        ],
+        terms: [
+          { term: "Momentum", def: "A measure of how hard it is to stop a moving object. momentum = mass × velocity." }
+        ],
+        callout: "p = m · v. Mass in kilograms, never weight in newtons."
+      },
+      {
+        heading: "Force and change in momentum",
+        body: [
+          "According to Newton's second law of motion, the force on an object is equal to the mass of the object multiplied by the acceleration, or the change in the object's velocity. Acceleration is a change in velocity — those two phrases describe the same thing, which is why the blank is \"change\" and not \"acceleration\" all over again.",
+          "Because momentum is the product of mass and velocity, the force on an object equals its change in momentum. A force applied over a stretch of time changes how much momentum an object has, and that quantity — force multiplied by time — is called impulse.",
+          "This is why crumple zones, airbags and landing on a crash mat all work. Stopping 20 kg·m/s of momentum in 2 seconds needs 10 N of force. Stopping the very same momentum in 0.1 seconds needs 200 N — twenty times the force, because the stop is twenty times quicker. Nothing about the momentum changed; only the time you spread it over did."
+        ],
+        terms: [
+          { term: "Impulse", def: "Force multiplied by the time it acts. An impulse changes an object's momentum." }
+        ],
+        callout: "Stopping something slowly takes less force than stopping it suddenly."
+      },
+      {
+        heading: "Conservation of momentum",
+        body: [
+          "In any collision, one object transfers momentum to another object. According to the law of conservation of momentum, the total momentum of a group of objects remains the same unless outside forces act on the objects.",
+          "One outside force is friction, which decreases the velocities of billiard balls and most other moving objects, and they lose momentum. That is the usual reason a real collision doesn't look perfectly conserved — momentum leaked out to the table, the floor, or the air.",
+          "To use the law, add up the momentum of everything before the collision and set it equal to the total afterwards. Two kilograms moving at 3 m/s into a stationary 1 kg block gives 6 kg·m/s before the crash. If they stick together, the combined 3 kg must still carry 6 kg·m/s, so they move off at 2 m/s."
+        ],
+        terms: [
+          { term: "Law of conservation of momentum", def: "The total momentum of a group of objects stays the same unless an outside force acts on them." }
+        ],
+        callout: "Total momentum before = total momentum after."
+      },
+      {
+        heading: "Elastic and inelastic collisions",
+        body: [
+          "In an elastic collision, the colliding objects bounce off each other. In an inelastic collision, the colliding objects stick together.",
+          "The names are easy to mix up, so anchor them to something physical: an elastic band bounces back, so elastic means bounce. Inelastic is the opposite — no bounce, they stay stuck.",
+          "In elastic and inelastic collisions, the total momentum of all the objects is always the same before and after any collision. This is the point worth remembering: it does not matter which kind of collision it is. Momentum is conserved either way."
+        ],
+        compare: {
+          left: { label: "Elastic", points: ["The objects bounce off each other", "They move apart separately", "Billiard balls, bouncing balls", "Momentum is conserved"] },
+          right: { label: "Inelastic", points: ["The objects stick together", "They move off as one object", "Train cars coupling, clay hitting clay", "Momentum is conserved"] }
+        },
+        callout: "Elastic bounces, inelastic sticks — and both conserve momentum."
+      }
+    ]
+  },
+
+  /* ---------------------------------------------------------------- */
+  {
+    id: "gravitation",
+    title: "The Law of Gravitation",
+    blurb: "Why everything attracts everything else — and what that means for weight.",
+    sections: [
+      {
+        heading: "About this unit",
+        body: [
+          "This unit is built from the course overview sheet rather than a full packet, so it is shorter than the others. It covers the law of gravitation and the topics listed under it: gravity, weight, weightlessness, falling objects, circular motion and projectile motion. When the full packet arrives there will be more detail to add."
+        ]
+      },
+      {
+        heading: "The law of universal gravitation",
+        body: [
+          "Every object attracts every other object with a force that is directly proportional to the masses of the objects and inversely proportional to the square of the distance between them.",
+          "The word every is doing a lot of work. It is not only planets and stars — you attract this screen, and it attracts you back with exactly the same force, which is a force pair just like the ones in the third law. The force is far too small to notice because your masses are tiny compared with a planet's."
+        ],
+        law: true,
+        callout: "Every object attracts every other object. No exceptions."
+      },
+      {
+        heading: "The formula",
+        body: [
+          "Force of gravity = (gravitational constant × mass₁ × mass₂) ÷ radius squared, written F = G · m₁ · m₂ ÷ r².",
+          "G is the gravitational constant, 6.674 × 10⁻¹¹ N·m²/kg². It never changes anywhere in the universe. m₁ and m₂ are the two masses in kilograms, and r is the distance between their centres in meters.",
+          "Read the formula as two separate rules. The masses are on top, so more mass means more force — double either mass and the force doubles. The distance is on the bottom and it is squared, so more distance means less force, and it drops off fast: double the distance and the force falls to one quarter, triple it and the force falls to one ninth.",
+          "One caution about wording. The overview sheet says the force is \"inversely proportional to the distance,\" but its own formula has r squared underneath. The formula is the one to trust — this is an inverse-square law, and the squared part is what makes gravity weaken so quickly with distance."
+        ],
+        numbered: {
+          label: "What happens to the force when…",
+          items: [
+            { head: "One mass doubles → force doubles.", text: "Mass is on top of the fraction, so the force grows in step with it." },
+            { head: "The distance doubles → force drops to one quarter.", text: "2 squared is 4, and the 4 is underneath." },
+            { head: "The distance triples → force drops to one ninth.", text: "3 squared is 9. Distance matters far more than mass does." }
+          ]
+        },
+        callout: "More mass, more force. More distance, much less force — squared."
+      },
+      {
+        heading: "Gravity, weight and weightlessness",
+        body: [
+          "Gravity is the attraction between masses; weight is the force gravity exerts on a particular object, which is why W = m · 9.81 works near Earth's surface. The 9.81 is what the gravitation formula produces for an object sitting on this particular planet.",
+          "Stand on a different planet and your mass is unchanged but your weight is different, because the planet's mass and radius are different numbers in the formula. Mass travels with you; weight depends on where you are.",
+          "Weightlessness confuses almost everyone. Astronauts floating in the space station are not beyond gravity's reach — at that altitude Earth's pull is still almost as strong as it is on the ground. They float because they and the station are both falling around the Earth together, so there is nothing pressing them against a floor. Weightless means nothing is pushing back on you, not that gravity has switched off."
+        ],
+        callout: "Weightless does not mean gravity-free. It means falling freely with everything around you."
+      },
+      {
+        heading: "Falling, circular and projectile motion",
+        body: [
+          "All three of these are gravity doing the same job in different situations, which is why they sit together on the sheet.",
+          "Falling objects accelerate straight down at 9.81 m/s², whatever their mass, as unit 4 covered. Projectile motion is what happens when something is moving sideways as it falls — a thrown ball keeps its sideways speed while gravity pulls it down at the same 9.81 m/s², and the combination curves its path. The sideways motion and the downward motion don't interfere with each other at all.",
+          "Circular motion is the same idea taken further. The Moon is falling toward Earth constantly, but it is also moving sideways fast enough that it keeps missing — so it curves around instead of landing. An orbit is a projectile that never hits the ground."
+        ],
+        list: {
+          label: "Same force, three situations",
+          items: [
+            "Falling: straight down at 9.81 m/s².",
+            "Projectile: sideways motion plus falling at 9.81 m/s², producing a curve.",
+            "Circular: moving sideways fast enough that falling becomes orbiting."
+          ]
+        },
+        callout: "An orbit is just falling while moving sideways fast enough to keep missing."
+      }
+    ]
   }
 ];
 
@@ -767,7 +947,31 @@ const FLASHCARDS = [
   { topic: "chapter4", front: "Why doesn't a heavy object fall faster than a light one?", back: "Gravity pulls harder on it, but its greater mass also gives it more inertia. The two effects increase by the same amount and cancel, so both accelerate at 9.81 m/s²." },
   { topic: "chapter4", front: "Why do insects survive long falls?", back: "They have a large surface area for their weight, so air resistance balances gravity almost at once. Their terminal velocity is very low, so they land slowly." },
   { topic: "chapter4", front: "Home run versus bunt, in terms of the second law", back: "A swing applies a much larger force, so by F = ma the ball accelerates far more and travels further. A bunt applies a small force and barely accelerates the ball." },
-  { topic: "chapter4", front: "Why does a large mass weigh more than a small one?", back: "W = m · 9.81. Gravity's pull is the same for everything, so the only difference is the mass — a bigger mass in gives a bigger weight out." }
+  { topic: "chapter4", front: "Why does a large mass weigh more than a small one?", back: "W = m · 9.81. Gravity's pull is the same for everything, so the only difference is the mass — a bigger mass in gives a bigger weight out." },
+
+  { topic: "third-law", front: "Newton's third law of motion", back: "When one object applies a force on a second object, the second object applies an equal force in the opposite direction on the first object." },
+  { topic: "third-law", front: "Force pair", back: "The forces that two objects apply to each other — equal in strength, opposite in direction, each acting on a different object." },
+  { topic: "third-law", front: "Why don't the forces in a force pair cancel?", back: "Because each one acts on a different object. Forces only cancel when they act on the same object." },
+  { topic: "third-law", front: "Action force vs reaction force", back: "The action force is the one you apply to an object. The reaction force is the equal and opposite force that object applies back on you." },
+  { topic: "third-law", front: "If the forces are always equal, why does anything move?", back: "The two forces act on different objects. When the force on one object is unbalanced, there is a net force and that object accelerates." },
+  { topic: "third-law", front: "Momentum", back: "A measure of how hard it is to stop a moving object. momentum = mass × velocity, in kg·m/s." },
+  { topic: "third-law", front: "The momentum formula", back: "p = m · v — mass in kilograms times velocity in m/s. Mass, not weight." },
+  { topic: "third-law", front: "Impulse", back: "Force multiplied by the time it acts. An impulse changes an object's momentum." },
+  { topic: "third-law", front: "Why do airbags and crumple zones work?", back: "They stretch the stopping time out. The same change in momentum spread over more time needs much less force." },
+  { topic: "third-law", front: "Law of conservation of momentum", back: "The total momentum of a group of objects remains the same unless outside forces act on them." },
+  { topic: "third-law", front: "What outside force makes billiard balls lose momentum?", back: "Friction, which decreases their velocities." },
+  { topic: "third-law", front: "Elastic collision", back: "The colliding objects bounce off each other. Think of an elastic band bouncing back." },
+  { topic: "third-law", front: "Inelastic collision", back: "The colliding objects stick together and move off as one." },
+  { topic: "third-law", front: "Is momentum conserved in both kinds of collision?", back: "Yes. In elastic and inelastic collisions the total momentum of all the objects is the same before and after." },
+
+  { topic: "gravitation", front: "The law of universal gravitation", back: "Every object attracts every other object with a force directly proportional to the masses and inversely proportional to the square of the distance between them." },
+  { topic: "gravitation", front: "The gravitation formula", back: "F = G · m₁ · m₂ ÷ r² — the gravitational constant times both masses, divided by the distance squared." },
+  { topic: "gravitation", front: "What is G?", back: "The gravitational constant, 6.674 × 10⁻¹¹ N·m²/kg². It is the same everywhere in the universe." },
+  { topic: "gravitation", front: "If the distance doubles, what happens to gravity?", back: "The force drops to one quarter. Distance is squared on the bottom of the formula, so 2² = 4." },
+  { topic: "gravitation", front: "If one mass doubles, what happens to gravity?", back: "The force doubles. Mass is on top of the fraction, so the force grows in step with it." },
+  { topic: "gravitation", front: "Why do astronauts float if gravity still acts on them?", back: "They and their spacecraft are falling around the Earth together, so nothing is pressing back on them. Weightless means nothing pushes on you, not that gravity is gone." },
+  { topic: "gravitation", front: "Projectile motion", back: "Sideways motion combined with falling at 9.81 m/s². The two are independent, and together they curve the path." },
+  { topic: "gravitation", front: "What is an orbit, really?", back: "An object falling toward Earth while moving sideways fast enough that it keeps missing — a projectile that never lands." }
 ];
 
 /* ===========================================================================
@@ -2030,5 +2234,361 @@ const QUESTIONS = [
     ],
     answer: 1,
     why: "m is mass, expressed in kilograms. Newtons are the unit of force, which is what F gives you."
+  },
+
+  /* ---------------- Newton's Third Law & Momentum ---------------- */
+  {
+    topic: "third-law",
+    q: "When an object applies a force on another object, the second object applies a force of the same ____ on the first object.",
+    choices: ["size", "mass", "speed", "direction"],
+    answer: 0,
+    why: "The same size — equal in strength. The direction is the opposite one, so \"direction\" is the wrong word for this blank."
+  },
+  {
+    topic: "third-law",
+    q: "When an object exerts a force on another object, the second object exerts a force on the first in the ____ direction.",
+    choices: ["same", "opposite", "downward", "forward"],
+    answer: 1,
+    why: "Equal in size, opposite in direction. Those two words together are Newton's third law."
+  },
+  {
+    topic: "third-law",
+    q: "Newton's third law of motion states that:",
+    choices: [
+      "An object in motion stays in motion unless acted on by a force",
+      "Force equals mass times acceleration",
+      "When one object applies a force on a second object, the second applies an equal force in the opposite direction on the first",
+      "The total momentum of a group of objects never changes"
+    ],
+    answer: 2,
+    why: "That is the third law stated fully. Saying which object each force acts on is the part that earns the marks."
+  },
+  {
+    topic: "third-law",
+    q: "A force pair is:",
+    choices: [
+      "Two forces acting on the same object",
+      "The forces that two objects apply to each other",
+      "Two forces that cancel each other out",
+      "A force applied twice in a row"
+    ],
+    answer: 1,
+    why: "A force pair is the forces two objects apply to each other — equal in strength, opposite in direction, and acting on different objects."
+  },
+  {
+    topic: "third-law",
+    q: "Why do the forces in a force pair NOT cancel each other out?",
+    choices: [
+      "One force is slightly stronger than the other",
+      "They act at different times",
+      "Each force acts on a different object",
+      "Friction uses one of them up"
+    ],
+    answer: 2,
+    why: "This is the key idea of the lesson. Forces only cancel when they act on the same object. In a force pair each force acts on a different object, so neither can cancel the other."
+  },
+  {
+    topic: "third-law",
+    q: "A book rests on a table. Gravity pulls it down, the table pushes it up. Is this a force pair?",
+    choices: [
+      "Yes — the forces are equal and opposite",
+      "No — both forces act on the book, so they are balanced forces",
+      "Yes — every pair of forces is a force pair",
+      "No — the table is not moving"
+    ],
+    answer: 1,
+    why: "Both of those forces act on the book, so they are balanced forces and they cancel. A force pair has its two forces on two different objects — the book pulls up on the Earth, and the book pushes down on the table."
+  },
+  {
+    topic: "third-law",
+    q: "When you push against an object, the force you apply is called the:",
+    choices: ["reaction force", "action force", "net force", "normal force"],
+    answer: 1,
+    why: "The force you apply is the action force. The equal and opposite force the object applies back on you is the reaction force."
+  },
+  {
+    topic: "third-law",
+    q: "A swimmer pushes water backward and moves forward. Which is the reaction force?",
+    choices: [
+      "The swimmer pushing the water backward",
+      "The water pushing the swimmer forward",
+      "Gravity pulling the swimmer down",
+      "The water's resistance slowing the swimmer"
+    ],
+    answer: 1,
+    why: "The swimmer's push on the water is the action; the water's push on the swimmer is the reaction. They act on different objects, which is why the swimmer moves."
+  },
+  {
+    topic: "third-law",
+    q: "If action and reaction forces are always equal, how does anything ever accelerate?",
+    choices: [
+      "The action force is applied first, giving it an advantage",
+      "The two forces act on different objects, so one object can have a net force on it",
+      "Reaction forces are slightly weaker in practice",
+      "Acceleration only happens when forces are unequal in size"
+    ],
+    answer: 1,
+    why: "The pair never cancels because the forces land on two different objects. Looking at just one of those objects, the forces on it may be unbalanced — and then there is a net force and it accelerates."
+  },
+  {
+    topic: "third-law",
+    q: "Momentum is a measure of:",
+    choices: [
+      "How much matter an object contains",
+      "How hard it is to stop a moving object",
+      "How fast an object is accelerating",
+      "The force of gravity on an object"
+    ],
+    answer: 1,
+    why: "Momentum measures how hard it is to stop a moving object. The amount of matter is mass, which is one of the two things momentum depends on."
+  },
+  {
+    topic: "third-law",
+    q: "Momentum is the product of an object's ____ and its ____.",
+    choices: [
+      "weight and velocity",
+      "mass and velocity",
+      "mass and acceleration",
+      "weight and acceleration"
+    ],
+    answer: 1,
+    why: "Mass and velocity. Weight is a force in newtons; mass in kilograms is what goes into p = m · v."
+  },
+  {
+    topic: "third-law",
+    q: "What is the momentum of a 1000 kg car travelling at 20 m/s?",
+    choices: ["50 kg·m/s", "1020 kg·m/s", "20,000 kg·m/s", "9810 kg·m/s"],
+    answer: 2,
+    why: "p = m · v = 1000 · 20 = 20,000 kg·m/s."
+  },
+  {
+    topic: "third-law",
+    q: "A 2000 kg truck moves at 10 m/s. A 1000 kg car moves at 20 m/s. Which has more momentum?",
+    choices: [
+      "The truck, because it has more mass",
+      "The car, because it is moving faster",
+      "They have exactly the same momentum",
+      "There is not enough information"
+    ],
+    answer: 2,
+    why: "Both come to 20,000 kg·m/s. Twice the mass at half the speed gives the same momentum, so either one is equally hard to stop."
+  },
+  {
+    topic: "third-law",
+    q: "A 70 kg runner moves at 5 m/s. What is the runner's momentum?",
+    choices: ["14 kg·m/s", "75 kg·m/s", "350 kg·m/s", "686 kg·m/s"],
+    answer: 2,
+    why: "p = m · v = 70 · 5 = 350 kg·m/s. The 686 answer comes from multiplying by 9.81, which belongs to weight, not momentum."
+  },
+  {
+    topic: "third-law",
+    q: "In what units is momentum measured?",
+    choices: ["newtons (N)", "kg·m/s", "m/s²", "kilograms"],
+    answer: 1,
+    why: "Mass in kilograms times velocity in m/s gives kg·m/s. Newtons are for force."
+  },
+  {
+    topic: "third-law",
+    q: "Because momentum is the product of mass and velocity, the force on an object equals its change in:",
+    choices: ["momentum", "mass", "weight", "direction"],
+    answer: 0,
+    why: "Force equals the change in momentum. Force multiplied by the time it acts is called impulse, and an impulse is what changes an object's momentum."
+  },
+  {
+    topic: "third-law",
+    q: "Impulse is:",
+    choices: [
+      "Mass multiplied by velocity",
+      "Force multiplied by the time it acts",
+      "Force divided by mass",
+      "The momentum lost to friction"
+    ],
+    answer: 1,
+    why: "Impulse is force times time, and it is what changes an object's momentum."
+  },
+  {
+    topic: "third-law",
+    q: "Why does an airbag reduce injury in a crash?",
+    choices: [
+      "It reduces the passenger's momentum before impact",
+      "It spreads the stop over more time, so less force is needed",
+      "It makes the collision elastic instead of inelastic",
+      "It cancels the reaction force"
+    ],
+    answer: 1,
+    why: "The change in momentum is the same either way. Stretching the stop over more time means the force needed is much smaller — stopping 20 kg·m/s in 2 seconds takes 10 N, but in 0.1 seconds it takes 200 N."
+  },
+  {
+    topic: "third-law",
+    q: "In any collision, one object transfers ____ to another object.",
+    choices: ["mass", "momentum", "weight", "inertia"],
+    answer: 1,
+    why: "Momentum is transferred between the objects. The total across all of them stays the same unless an outside force acts."
+  },
+  {
+    topic: "third-law",
+    q: "The law of conservation of momentum states that:",
+    choices: [
+      "Momentum is always lost in a collision",
+      "The total momentum of a group of objects stays the same unless outside forces act",
+      "Momentum can be created but not destroyed",
+      "Each object keeps its own momentum in a collision"
+    ],
+    answer: 1,
+    why: "The total stays the same unless an outside force acts on the objects. Individual objects do swap momentum between themselves."
+  },
+  {
+    topic: "third-law",
+    q: "What outside force causes billiard balls to lose momentum?",
+    choices: ["gravity", "friction", "air pressure", "inertia"],
+    answer: 1,
+    why: "Friction decreases the velocities of billiard balls and most other moving objects, so they lose momentum to their surroundings."
+  },
+  {
+    topic: "third-law",
+    q: "In an elastic collision, the colliding objects:",
+    choices: ["stick together", "bounce off each other", "both stop", "lose all their momentum"],
+    answer: 1,
+    why: "Elastic means bounce — think of an elastic band springing back. Sticking together is an inelastic collision."
+  },
+  {
+    topic: "third-law",
+    q: "In an inelastic collision, the colliding objects:",
+    choices: ["bounce off each other", "stick together", "pass through each other", "gain momentum"],
+    answer: 1,
+    why: "Inelastic means no bounce — the objects stay stuck and move off as a single object."
+  },
+  {
+    topic: "third-law",
+    q: "In which kind of collision is total momentum conserved?",
+    choices: ["elastic only", "inelastic only", "both elastic and inelastic", "neither"],
+    answer: 2,
+    why: "In elastic and inelastic collisions alike, the total momentum of all the objects is the same before and after. The kind of collision changes whether they bounce, not whether momentum is conserved."
+  },
+  {
+    topic: "third-law",
+    q: "A 2 kg block moving at 3 m/s hits a stationary 1 kg block and they stick together. How fast do they move?",
+    choices: ["6 m/s", "3 m/s", "2 m/s", "1.5 m/s"],
+    answer: 2,
+    why: "Momentum before = 2 · 3 = 6 kg·m/s. They stick, so the combined 3 kg must still carry 6 kg·m/s: v = 6 ÷ 3 = 2 m/s."
+  },
+
+  /* ---------------- The Law of Gravitation ---------------- */
+  {
+    topic: "gravitation",
+    q: "The law of universal gravitation says that gravitational force is:",
+    choices: [
+      "Directly proportional to the masses and inversely proportional to the square of the distance",
+      "Directly proportional to the distance and inversely proportional to the masses",
+      "The same between any two objects",
+      "Only significant between planets and stars"
+    ],
+    answer: 0,
+    why: "More mass means more force; more distance means much less force, because the distance is squared on the bottom of the formula."
+  },
+  {
+    topic: "gravitation",
+    q: "Which objects attract each other gravitationally?",
+    choices: [
+      "Only objects in space",
+      "Only objects with very large mass",
+      "Every object attracts every other object",
+      "Only objects that are touching"
+    ],
+    answer: 2,
+    why: "Every object attracts every other object. Between everyday objects the force is far too small to notice, but it is there."
+  },
+  {
+    topic: "gravitation",
+    q: "In F = G · m₁ · m₂ ÷ r², what does r stand for?",
+    choices: [
+      "The radius of the larger object",
+      "The distance between the objects",
+      "The rate of acceleration",
+      "The resistance between them"
+    ],
+    answer: 1,
+    why: "r is the distance between the centres of the two objects, and it is squared — which is why gravity weakens so quickly as things move apart."
+  },
+  {
+    topic: "gravitation",
+    q: "If the distance between two objects doubles, the gravitational force between them:",
+    choices: ["doubles", "halves", "drops to one quarter", "stays the same"],
+    answer: 2,
+    why: "The distance is squared on the bottom of the formula, so doubling it divides the force by 2² = 4."
+  },
+  {
+    topic: "gravitation",
+    q: "If the distance between two objects triples, the gravitational force becomes:",
+    choices: ["one third", "one sixth", "one ninth", "three times larger"],
+    answer: 2,
+    why: "3² = 9, and the 9 is underneath — so the force falls to one ninth."
+  },
+  {
+    topic: "gravitation",
+    q: "If one object's mass doubles and the distance stays the same, the gravitational force:",
+    choices: ["doubles", "halves", "quadruples", "stays the same"],
+    answer: 0,
+    why: "The masses are on top of the fraction and are not squared, so doubling one mass doubles the force."
+  },
+  {
+    topic: "gravitation",
+    q: "What is G in the gravitation formula?",
+    choices: [
+      "The acceleration due to gravity, 9.81 m/s²",
+      "The gravitational constant, the same everywhere in the universe",
+      "The mass of the Earth",
+      "The force of gravity between the two objects"
+    ],
+    answer: 1,
+    why: "G is the gravitational constant, 6.674 × 10⁻¹¹ N·m²/kg². Don't confuse it with 9.81 m/s², which is the acceleration gravity produces near Earth's surface."
+  },
+  {
+    topic: "gravitation",
+    q: "An astronaut floats inside an orbiting space station. Why?",
+    choices: [
+      "There is no gravity that far from Earth",
+      "The astronaut and the station are falling around Earth together",
+      "The astronaut's mass has become zero",
+      "The station's motion cancels gravity out"
+    ],
+    answer: 1,
+    why: "Gravity at that altitude is nearly as strong as on the ground. The astronaut floats because everything around them is falling at the same rate, so nothing presses back on them."
+  },
+  {
+    topic: "gravitation",
+    q: "An astronaut travels to a planet with weaker gravity. What changes?",
+    choices: [
+      "Their mass decreases but their weight stays the same",
+      "Their weight decreases but their mass stays the same",
+      "Both mass and weight decrease",
+      "Neither changes"
+    ],
+    answer: 1,
+    why: "Mass is the amount of matter and travels with you. Weight is the force gravity exerts, so it depends on the planet's mass and radius."
+  },
+  {
+    topic: "gravitation",
+    q: "A ball is thrown sideways. What does gravity do to its sideways motion?",
+    choices: [
+      "Slows it down immediately",
+      "Nothing — gravity only pulls it downward",
+      "Speeds it up",
+      "Reverses it"
+    ],
+    answer: 1,
+    why: "Gravity acts downward at 9.81 m/s². The sideways motion carries on independently, and combining the two is what curves the path — that is projectile motion."
+  },
+  {
+    topic: "gravitation",
+    q: "What is an orbit, in terms of falling?",
+    choices: [
+      "An object far enough away that gravity cannot reach it",
+      "An object falling toward Earth while moving sideways fast enough to keep missing",
+      "An object balanced between two gravitational pulls",
+      "An object moving too fast for gravity to affect it"
+    ],
+    answer: 1,
+    why: "An orbiting object is constantly falling toward Earth, but its sideways speed means it keeps missing. An orbit is a projectile that never lands."
   }
 ];
