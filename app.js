@@ -101,18 +101,35 @@
   function buildQuiz(pool, n) {
     if (pool.length <= n) return shuffle(pool).map(scramble);
 
-    // Take proportionally from each topic so one unit can't swamp the quiz.
+    // Spread the questions across units so one unit can't swamp the quiz.
+    //
+    // Plain rounding-down used to starve a small unit: with 10 units and a
+    // 198-question pool, an 11-question unit's share works out to 0.83 and
+    // floors to zero, so it was served barely a fifth as often as the rest.
+    // Largest-remainder apportionment hands out the leftover places to the
+    // units with the biggest fractions, so a small unit still gets its turn.
     const byTopic = {};
     pool.forEach((q) => (byTopic[q.topic] = byTopic[q.topic] || []).push(q));
-    const ids = Object.keys(byTopic);
-    const picked = [];
 
-    ids.forEach((id) => {
-      const share = Math.floor((byTopic[id].length / pool.length) * n);
-      picked.push(...shuffle(byTopic[id]).slice(0, share));
+    const quota = Object.keys(byTopic).map((id) => {
+      const exact = (byTopic[id].length / pool.length) * n;
+      const base = Math.floor(exact);
+      return { id, base, frac: exact - base, available: byTopic[id].length };
     });
 
-    // Fill any remainder from whatever's left.
+    let seats = quota.reduce((a, q) => a + q.base, 0);
+    // Hand out the remaining places, biggest fraction first; ties broken at
+    // random so the same unit isn't always the lucky one.
+    shuffle(quota)
+      .sort((a, b) => b.frac - a.frac)
+      .forEach((q) => {
+        if (seats < n && q.base < q.available) { q.base++; seats++; }
+      });
+
+    const picked = [];
+    quota.forEach((q) => picked.push(...shuffle(byTopic[q.id]).slice(0, q.base)));
+
+    // Top up if rounding still left us short.
     const taken = new Set(picked.map(qid));
     const rest = shuffle(pool.filter((q) => !taken.has(qid(q))));
     while (picked.length < n && rest.length) picked.push(rest.pop());

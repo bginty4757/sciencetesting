@@ -801,6 +801,68 @@ const TOPICS = [
           right: { label: "Inelastic", points: ["The objects stick together", "They move off as one object", "Train cars coupling, clay hitting clay", "Momentum is conserved"] }
         },
         callout: "Elastic bounces, inelastic sticks — and both conserve momentum."
+      },
+      {
+        heading: "Telling action from reaction",
+        body: [
+          "One worksheet gives you pairs of objects and asks which exerts the action force and which exerts the reaction. The rule that sorts them out: the object that does something — the one that moves, pushes or initiates — exerts the action force. The thing it acts on pushes back with the reaction.",
+          "Read the pair and ask who is doing the acting. The order the two objects are printed in does not tell you anything, so don't assume the first one listed is the action."
+        ],
+        numbered: {
+          label: "All ten pairs",
+          items: [
+            { head: "A: swimmer's hands → R: water", text: "The hands push the water." },
+            { head: "A: a runner's foot → R: a starting block", text: "The foot pushes the block, even though the block is printed first." },
+            { head: "A: a baseball bat → R: a baseball", text: "The bat swings into the ball." },
+            { head: "A: a paddle pushing a boat → R: water under a paddle", text: "The paddle pushes the water." },
+            { head: "A: a cat jumping off a table → R: a table", text: "The cat pushes off." },
+            { head: "A: an arrow → R: a target", text: "The arrow strikes the target." },
+            { head: "A: an airplane wing pushing down on air → R: air pushing up on a wing", text: "The wing acts on the air; the air pushes back and that is what lifts the plane." },
+            { head: "A: a girl sitting in a chair → R: a chair supporting a girl", text: "The girl presses down; the chair supports. \"Supporting\" is a giveaway that it is the reaction." },
+            { head: "A: wind → R: a windmill", text: "The wind does the pushing here, so the windmill is the one reacting." },
+            { head: "A: a pencil → R: a piece of paper", text: "The pencil presses on the paper." }
+          ]
+        },
+        callout: "Whoever does the acting exerts the action force. The order on the page means nothing."
+      },
+      {
+        heading: "True or false — the statements to watch",
+        body: [
+          "A true/false worksheet on this lesson hides its difficulty in a few statements that are only slightly altered. These are the ones worth reading twice."
+        ],
+        numbered: {
+          label: "The ten statements, with the answers",
+          items: [
+            { head: "FALSE — the third law says the second object exerts a force in the same direction.", text: "Opposite direction. Swapping \"opposite\" for \"same\" is the easiest way to make this statement false." },
+            { head: "TRUE — the forces two objects exert on each other are called a force pair.", text: "" },
+            { head: "TRUE — forces in a force pair never cancel each other.", text: "Never, because they act on different objects. The word \"never\" looks extreme, which makes people doubt a statement that is actually correct." },
+            { head: "FALSE — the force a hammer exerts on a nail is the reaction force.", text: "The hammer is doing the acting, so that is the action force. The nail's push back on the hammer is the reaction." },
+            { head: "TRUE — if an object experiences a net unbalanced force, it accelerates.", text: "Straight from the second law." },
+            { head: "TRUE — in p = m × v, the letter p stands for momentum.", text: "p is the standard symbol for momentum, even though the word starts with an m." },
+            { head: "FALSE — a bullet has more momentum than a moving ship.", text: "A bullet is fast but almost massless; a ship's mass is enormous. Momentum needs both, and the ship wins by a huge margin." },
+            { head: "FALSE — in collisions, momentum is seldom conserved unless an outside force acts.", text: "This one is backwards. Momentum IS conserved unless an outside force acts." },
+            { head: "TRUE — a collision between two billiard balls is an elastic collision.", text: "They bounce apart, so it is elastic." },
+            { head: "FALSE — a force that causes objects to gain momentum is friction.", text: "Friction takes momentum away." }
+          ]
+        },
+        callout: "Watch for \"same\" swapped for \"opposite,\" and for sentences turned backwards."
+      },
+      {
+        heading: "Short answers to have ready",
+        body: [
+          "The written practice sheet asks these in words. Say the full version — naming which object each force acts on is what earns the mark."
+        ],
+        numbered: {
+          label: "Six to know cold",
+          items: [
+            { head: "What is Newton's third law?", text: "When one object exerts a force on a second object, the second object exerts a force equal in size and opposite in direction back on the first object." },
+            { head: "What are the two parts of a force pair?", text: "The action force and the reaction force." },
+            { head: "Why don't those two parts cancel each other?", text: "Because each one acts on a different object. Forces only cancel when they act on the same object." },
+            { head: "How does a swimmer move through water?", text: "The swimmer's hands push the water backward — the action force. The water pushes the swimmer forward with an equal and opposite reaction force. Because the two forces act on different things, the swimmer moves." },
+            { head: "Determine the momentum of a 3 kg ball moving at 4 m/s.", text: "p = m · v = 3 × 4 = 12 kg·m/s." },
+            { head: "Explain conservation of momentum.", text: "The total momentum of a group of objects stays the same unless an outside force acts on them. In a collision momentum moves from one object to the other, but the total is unchanged." }
+          ]
+        }
       }
     ]
   },
@@ -869,6 +931,246 @@ const TOPICS = [
           ]
         },
         callout: "An orbit is just falling while moving sideways fast enough to keep missing."
+      }
+    ]
+  },
+
+  /* ---------------------------------------------------------------- */
+  {
+    id: "impulse",
+    title: "Impulse",
+    blurb: "Force multiplied by time — and why that equals the change in momentum.",
+    sections: [
+      {
+        heading: "Two ways to change momentum",
+        body: [
+          "The momentum of a body in motion can be changed in two ways. The size of the force producing the motion can be increased or decreased, and the amount of time the force acts can be increased or decreased.",
+          "Both of those matter equally, and that is the whole idea behind impulse. A small force applied for a long time can produce the same momentum change as a large force applied over a short time."
+        ],
+        callout: "Change the force, change the time, or change both."
+      },
+      {
+        heading: "What impulse is",
+        body: [
+          "Impulse is defined as the product of force multiplied by the time the force acts on a body. It is abbreviated I or J, and written J = F × t.",
+          "When a force is applied to a rigid body it changes the momentum of that body. If the momentum of an object changes, then either the mass or the velocity changes. If the mass remains unchanged, then the velocity changes and acceleration occurs.",
+          "A force sustained over a long time produces more change in momentum than the same force applied over a short time, because it is the product of the force and the time that matters.",
+          "Impulse is measured in N·s, newton seconds, because both the force and the time interval matter in changing momentum."
+        ],
+        terms: [
+          { term: "Impulse (J)", def: "Force multiplied by the time it acts. J = F × t, measured in N·s." }
+        ],
+        callout: "J = F × t. Measured in newton seconds."
+      },
+      {
+        heading: "Impulse equals change in momentum",
+        body: [
+          "The impulse is always equal to the change of momentum. That sentence is the most useful thing in this lesson, because it means a question about impulse and a question about momentum change are the same question with different wording.",
+          "The units prove it. A newton is 1 kg·m/s², so a newton second is kg·m/s² × s, which cancels down to kg·m/s — exactly the unit of momentum. N·s and kg·m/s are the same unit wearing two different hats.",
+          "That gives you a second formula. Since impulse equals change in momentum, F × t = m × Δv. If a question gives you any three of force, time, mass and velocity change, you can always find the fourth."
+        ],
+        numbered: {
+          label: "Four ways to use the same relationship",
+          items: [
+            { head: "Impulse from force and time → J = F · t", text: "Multiply them." },
+            { head: "Impulse from mass and velocity change → J = m · Δv", text: "Also gives the momentum change, because they are the same thing." },
+            { head: "Force from impulse and time → F = J ÷ t", text: "Divide the impulse by how long the force acted." },
+            { head: "Velocity change from impulse and mass → Δv = J ÷ m", text: "Divide the impulse by the mass." }
+          ]
+        },
+        callout: "Impulse = change in momentum. N·s and kg·m/s are the same unit."
+      },
+      {
+        heading: "The car, step by step",
+        body: [
+          "A 1000 kg car is at rest at a stoplight. When the light turns green it is pushed by a net force of 2000 N for 10 seconds. The worksheet walks through eleven questions about it, and they build on each other — each answer feeds the next.",
+          "Then the car cruises, then it brakes to rest in 4 seconds. Notice what happens to the signs when it brakes: the momentum change and the force both go negative, because they point against the motion."
+        ],
+        numbered: {
+          label: "All eleven answers",
+          items: [
+            { head: "Acceleration → 2 m/s²", text: "a = F ÷ m = 2000 ÷ 1000. The unit is m/s², not m/s — it is an acceleration." },
+            { head: "Change in velocity → 20 m/s", text: "Δv = a · t = 2 × 10." },
+            { head: "Impulse → 20,000 N·s", text: "J = F · t = 2000 × 10." },
+            { head: "Change in momentum → 20,000 kg·m/s", text: "The same number as the impulse. That is not a coincidence — it is the rule." },
+            { head: "Final velocity → 20 m/s", text: "It started at 0 and gained 20 m/s." },
+            { head: "Change in momentum while cruising → zero", text: "Constant velocity means momentum is not changing." },
+            { head: "Impulse while cruising → zero", text: "No change in momentum means no impulse. The net force is zero." },
+            { head: "Change in momentum while braking → −20,000 kg·m/s", text: "From 20,000 down to 0. The minus sign says it is losing momentum." },
+            { head: "Impulse while braking → −20,000 N·s", text: "Equal to the momentum change, as always." },
+            { head: "Average stopping force → −5000 N", text: "F = J ÷ t = −20,000 ÷ 4. Compare it with the 2000 N that got the car moving: stopping in 4 seconds takes more force than accelerating for 10." },
+            { head: "Acceleration while stopping → −5 m/s²", text: "a = Δv ÷ t = −20 ÷ 4. Negative because it is slowing down." }
+          ]
+        },
+        callout: "Stopping in 4 seconds needs more force than accelerating for 10 — same car, shorter time."
+      },
+      {
+        heading: "Watch for numbers you don't need",
+        body: [
+          "Several of the worksheet problems hand you a number that has nothing to do with the answer. That is deliberate — it is testing whether you understand the relationship or are just grabbing at whatever digits are on the page.",
+          "The sheet even has a name for the habit it is trying to break: formula fixation, which it describes as a disease common among physics students who treat the subject as applied maths and combine numbers and equations without asking what they mean.",
+          "The cure is to decide what the question is asking for first, then pick only the numbers that relationship needs."
+        ],
+        numbered: {
+          label: "Problems 12 to 16, worked",
+          items: [
+            { head: "800 N changes an 80 kg fullback's velocity by 10 m/s. Impulse? → 800 N·s", text: "Impulse equals momentum change: m · Δv = 80 × 10 = 800 N·s. The 800 N force is not needed, and it matching the answer is a coincidence." },
+            { head: "A 0.80 kg soccer ball gets a 25 N·s impulse. Momentum change? → 25 kg·m/s", text: "No calculation at all. Impulse IS the momentum change, so the answer is the number you were given. The mass is a pure distractor." },
+            { head: "A 1200 kg car goes from 25 m/s to 10 m/s in 5.0 s. Force? → −3600 N", text: "Δv = 10 − 25 = −15. Δp = 1200 × −15 = −18,000. F = −18,000 ÷ 5 = −3600 N. Subtract in the right order: final minus initial." },
+            { head: "A 90 kg tight end meets a 400 N·s impulse. Velocity change? → about 4.44 m/s", text: "Δv = J ÷ m = 400 ÷ 90. His starting speed of 9.0 m/s is a distractor — the question asks for the change, not the final speed." },
+            { head: "A 0.10 kg puck goes from 40 m/s to 0 in 0.025 s. Force? → −160 N", text: "Δp = 0.10 × −40 = −4 kg·m/s. F = −4 ÷ 0.025 = −160 N. A tiny puck produces a big force because the time is so short." }
+          ]
+        },
+        callout: "Decide what you're solving for before you pick up any numbers."
+      },
+      {
+        heading: "The brain twister",
+        body: [
+          "A 0.10 kg hockey puck is at rest. It gets a force of 20 N for 0.2 seconds that sets it moving. Over the next 2.0 seconds it meets 0.4 N of resistance. Finally it gets 24 N for 0.05 seconds in the direction of motion. What is its final velocity?",
+          "The trick is that there are three separate impulses and you add them — but the resistance one is negative, because it pushes against the motion.",
+          "First impulse: 20 × 0.2 = +4 N·s. Second: 0.4 × 2.0 = 0.8 N·s, but it resists, so −0.8. Third: 24 × 0.05 = +1.2 N·s. Total: 4 − 0.8 + 1.2 = 4.4 N·s.",
+          "That total impulse is the total change in momentum. The puck started at rest, so its final momentum is 4.4 kg·m/s, and v = 4.4 ÷ 0.10 = 44 m/s."
+        ],
+        callout: "Add the impulses, but make anything that opposes the motion negative."
+      },
+      {
+        heading: "Where impulse shows up",
+        body: [
+          "Every one of these is a force applied over a stretch of time to change something's momentum."
+        ],
+        list: {
+          label: "Examples from the sheet",
+          items: [
+            "The gunpowder accelerating the bullet in a rifle.",
+            "The bow string accelerating the arrow.",
+            "The rocket engines accelerating the shuttle.",
+            "The fist accelerating the punching bag.",
+            "A golf club striking a golf ball.",
+            "A tennis racket striking a tennis ball."
+          ]
+        }
+      },
+      {
+        heading: "Thrust",
+        body: [
+          "A system with variable mass is one that throws part of itself away — a rocket burning fuel is the standard example.",
+          "When a system expels mass in one direction, the force the expelled mass applies to the system is called thrust. The force the system applies to the mass being expelled is equal in magnitude but opposite in direction.",
+          "That last sentence should sound familiar: it is Newton's third law. The rocket pushes exhaust gas one way, the gas pushes the rocket the other way, and they are a force pair."
+        ],
+        terms: [
+          { term: "Thrust", def: "The force that expelled mass applies back on the system that expelled it." }
+        ],
+        callout: "Thrust is the third law with the rocket pushing its own fuel away."
+      }
+    ]
+  },
+
+  /* ---------------------------------------------------------------- */
+  {
+    id: "collisions",
+    title: "Collision Problems",
+    blurb: "Every conservation-of-momentum problem, and the traps in each kind.",
+    sections: [
+      {
+        heading: "The one rule behind all of them",
+        body: [
+          "For a collision between two objects in an isolated system, the total momentum of the two objects before the collision is equal to the total momentum of the two objects after the collision. The momentum lost by the first object is gained by the second object, and vice versa. There are no exceptions to this law.",
+          "Every problem on these sheets is that one sentence turned into arithmetic. Write it the same way every time:",
+          "(m × v)₁ before + (m × v)₂ before = (m × v)₁ after + (m × v)₂ after",
+          "Fill in the three numbers you know, and solve for the one you don't. What changes from problem to problem is only what the right-hand side looks like."
+        ],
+        law: true,
+        callout: "Total momentum before = total momentum after. Every time."
+      },
+      {
+        heading: "Four shapes of problem",
+        body: [
+          "Before doing any arithmetic, work out which of these four you are looking at. That decides how the right-hand side is written, and almost every lost mark comes from setting that up wrong."
+        ],
+        numbered: {
+          label: "Identify the shape first",
+          items: [
+            { head: "They stick together (inelastic).", text: "One combined object afterwards, so the right side is a single term: (m₁ + m₂) × v. Watch for words like couples, embeds, catches, holds on, or \"move as a single object.\"" },
+            { head: "They bounce off each other (elastic or semi-elastic).", text: "Two separate terms afterwards, each with its own velocity. Look for bounces, rebounds, or two different speeds given for afterwards." },
+            { head: "Something passes through.", text: "Still two terms — the bullet keeps going at a slower speed and the target moves off. The bullet's mass appears on both sides." },
+            { head: "An explosion or push-off.", text: "Everything starts at rest, so the total before is zero. That means the two momenta afterwards must cancel: one object goes one way, the other goes the opposite way." }
+          ]
+        }
+      },
+      {
+        heading: "Objects that stick together",
+        body: [
+          "The most common shape. Add the momenta before, then divide by the combined mass.",
+          "A 13,500 kg freight car at 4.5 m/s couples with a 25,000 kg car at rest. Before: 13,500 × 4.5 = 60,750 kg·m/s. The combined mass is 38,500 kg, so v = 60,750 ÷ 38,500 = 1.58 m/s.",
+          "A 40 kg girl at 3.5 m/s is caught by a 65 kg friend standing still. Before: 140 kg·m/s. Combined mass 105 kg. v = 140 ÷ 105 = 1.33 m/s.",
+          "A 0.01 kg bullet at 700 m/s embeds in a 0.95 kg block. Before: 7 kg·m/s. Combined mass 0.96 kg. v = 7 ÷ 0.96 = 7.29 m/s."
+        ],
+        list: {
+          label: "More of the same shape",
+          items: [
+            "3.2 kg at 5.1 m/s plus 1.8 kg at 1.4 m/s, both rightward: (16.32 + 2.52) ÷ 5.0 = 3.77 m/s.",
+            "A 15 kg medicine ball at 20 into a 60 kg person at rest: 300 ÷ 75 = 4.",
+            "A 0.150 kg baseball at 45 m/s into a 0.250 kg mitt: 6.75 ÷ 0.40 = 16.9 m/s."
+          ]
+        },
+        callout: "Stick together → one velocity afterwards → divide by the combined mass."
+      },
+      {
+        heading: "Objects that bounce or pass through",
+        body: [
+          "Here both objects still exist separately afterwards, so the right-hand side keeps two terms.",
+          "A 0.015 kg bullet at 500 m/s goes through a 1.5 kg block and leaves at 400 m/s. Before: 0.015 × 500 = 7.5. The bullet afterwards: 0.015 × 400 = 6. So the block must have 7.5 − 6 = 1.5 kg·m/s of momentum, and v = 1.5 ÷ 1.5 = 1 m/s.",
+          "A 3000 kg truck at 10 m/s hits a parked 1000 kg car and sets it moving at 15 m/s. Before: 30,000. The car takes 15,000. The truck keeps 15,000, so its new speed is 15,000 ÷ 3000 = 5 m/s.",
+          "A rebound is the same shape with one extra catch. A 0.5 kg cart at 129 cm/s hits a 1.5 kg cart at rest and rebounds at 45 cm/s. Rebounds means it reverses, so its velocity afterwards is −45, not 45. Before: 64.5. After: (0.5 × −45) + 1.5v = −22.5 + 1.5v. So 1.5v = 87 and v = 58 cm/s."
+        ],
+        callout: "\"Rebounds\" means the velocity turns negative. Forgetting that loses the problem."
+      },
+      {
+        heading: "Explosions and push-offs",
+        body: [
+          "When everything starts at rest the total momentum is zero, and it has to stay zero. So whatever momentum one object gains, the other must gain exactly as much in the opposite direction.",
+          "A 55 kg skater at rest throws a 3 kg ball at 8 m/s. The ball carries 3 × 8 = 24 kg·m/s one way, so the skater must carry 24 kg·m/s the other way. v = 24 ÷ 55 = 0.44 m/s, backwards.",
+          "The skater moves much slower than the ball because the skater has far more mass. Same momentum, bigger mass, smaller velocity.",
+          "This is also what thrust is. A rocket at rest throws gas backwards and moves forwards for exactly this reason."
+        ],
+        callout: "Starts at rest → the two objects fly apart with equal and opposite momentum."
+      },
+      {
+        heading: "Head-on collisions: the sign trap",
+        body: [
+          "When the two objects move toward each other, one of the velocities must be negative. Choose a positive direction, stick to it for the whole problem, and give anything moving the other way a minus sign.",
+          "A 75 kg fullback runs east at 8 m/s into a 100 kg lineman running west at 4 m/s, and they stick. Taking east as positive: 75 × 8 = 600, and 100 × (−4) = −400. Total before = 200 kg·m/s, not 1000. Combined mass is 175 kg, so v = 200 ÷ 175 = 1.14 m/s east.",
+          "A 3000 kg truck at 5 km/hr right meets a 1000 kg car at 10 km/hr left. Total = 15,000 − 10,000 = 5000. Combined mass 4000. v = 1.25 km/hr, rightward.",
+          "A 0.5 kg cart at 92.8 cm/s right meets a 1.5 kg cart at 21.6 cm/s left. Total = 46.4 − 32.4 = 14.0 kg·cm/s. Combined mass 2.0 kg, so v = 7 cm/s rightward."
+        ],
+        list: {
+          label: "How to keep the signs straight",
+          items: [
+            "Pick a positive direction before you write anything down — right, or east.",
+            "Anything moving the other way gets a minus sign on its velocity.",
+            "Add, don't subtract. The minus sign in the number does the subtracting for you.",
+            "A negative answer is not a mistake — it means the combined object moves in the negative direction."
+          ]
+        },
+        callout: "Head-on means one velocity is negative. Add them; the sign does the work."
+      },
+      {
+        heading: "The unit traps",
+        body: [
+          "Two of the problems warn you to be careful of the units on mass, and they mean it.",
+          "A 25.0 gram bullet is 0.025 kg. Leave it in grams and every number afterwards is wrong by a factor of a thousand. Convert first, before anything else goes on the page.",
+          "Worked through: a 25.0 g bullet embeds in a 2.35 kg melon and the pair moves off at 3.82 m/s. The combined mass is 0.025 + 2.35 = 2.375 kg, so the momentum afterwards is 2.375 × 3.82 = 9.0725 kg·m/s. All of that came from the bullet, so its entry speed was 9.0725 ÷ 0.025 = 363 m/s.",
+          "And the pass-through version: the same bullet enters at 217 m/s and exits at 109 m/s. Before: 0.025 × 217 = 5.425. Bullet after: 0.025 × 109 = 2.725. The melon gets 5.425 − 2.725 = 2.7 kg·m/s, so v = 2.7 ÷ 2.35 = 1.15 m/s."
+        ],
+        numbered: {
+          label: "Before you start any problem",
+          items: [
+            { head: "Grams → kilograms.", text: "Divide by 1000. A 25.0 g bullet is 0.025 kg." },
+            { head: "Keep the speed units consistent.", text: "If the speeds are in cm/s, the answer is in cm/s. You don't have to convert, but you must not mix." },
+            { head: "Label the answer.", text: "A velocity is m/s or cm/s, never m/kg. Momentum is kg·m/s." }
+          ]
+        },
+        callout: "Convert grams to kilograms first, before any other arithmetic."
       }
     ]
   }
@@ -971,7 +1273,28 @@ const FLASHCARDS = [
   { topic: "gravitation", front: "If one mass doubles, what happens to gravity?", back: "The force doubles. Mass is on top of the fraction, so the force grows in step with it." },
   { topic: "gravitation", front: "Why do astronauts float if gravity still acts on them?", back: "They and their spacecraft are falling around the Earth together, so nothing is pressing back on them. Weightless means nothing pushes on you, not that gravity is gone." },
   { topic: "gravitation", front: "Projectile motion", back: "Sideways motion combined with falling at 9.81 m/s². The two are independent, and together they curve the path." },
-  { topic: "gravitation", front: "What is an orbit, really?", back: "An object falling toward Earth while moving sideways fast enough that it keeps missing — a projectile that never lands." }
+  { topic: "gravitation", front: "What is an orbit, really?", back: "An object falling toward Earth while moving sideways fast enough that it keeps missing — a projectile that never lands." },
+
+  { topic: "impulse", front: "Impulse", back: "The product of force multiplied by the time the force acts. J = F × t, measured in N·s." },
+  { topic: "impulse", front: "The impulse formula", back: "J = F × t — force times the time it acts." },
+  { topic: "impulse", front: "Impulse equals what?", back: "The change in momentum. A question about impulse and a question about momentum change are the same question." },
+  { topic: "impulse", front: "Why are N·s and kg·m/s the same unit?", back: "A newton is kg·m/s². Multiply by seconds and it becomes kg·m/s — the unit of momentum. That is why impulse equals momentum change." },
+  { topic: "impulse", front: "Two ways to change an object's momentum", back: "Change the size of the force, or change the amount of time the force acts." },
+  { topic: "impulse", front: "Finding velocity change from an impulse", back: "Δv = J ÷ m. Divide the impulse by the mass." },
+  { topic: "impulse", front: "Finding force from an impulse", back: "F = J ÷ t. Divide the impulse by the time the force acted." },
+  { topic: "impulse", front: "A small force for a long time vs a large force briefly", back: "They can produce the same change in momentum, because impulse is the product of force and time." },
+  { topic: "impulse", front: "Thrust", back: "When a system expels mass, the force the expelled mass applies back on the system. The rocket pushes the gas, the gas pushes the rocket — a force pair." },
+  { topic: "impulse", front: "What is \"formula fixation\"?", back: "Combining whatever numbers are on the page without asking what they mean. The cure is to decide what you are solving for first, then pick only the numbers you need." },
+
+  { topic: "collisions", front: "The conservation of momentum equation", back: "(m·v)₁ before + (m·v)₂ before = (m·v)₁ after + (m·v)₂ after. Total momentum before equals total after." },
+  { topic: "collisions", front: "They stick together — how do you write the right-hand side?", back: "As one term: (m₁ + m₂) × v. One combined object means one velocity." },
+  { topic: "collisions", front: "They bounce apart — how do you write the right-hand side?", back: "As two separate terms, each with its own velocity afterwards." },
+  { topic: "collisions", front: "What does \"rebounds\" tell you about the velocity?", back: "It reverses, so the velocity afterwards is negative. A cart rebounding at 45 cm/s has a velocity of −45." },
+  { topic: "collisions", front: "Everything starts at rest — what is the total momentum?", back: "Zero, and it stays zero. The two objects fly apart with equal and opposite momentum." },
+  { topic: "collisions", front: "Head-on collision — what do you do with the velocities?", back: "Pick a positive direction and give anything moving the other way a minus sign. Then add; the sign does the subtracting." },
+  { topic: "collisions", front: "What is the first thing to do with a mass given in grams?", back: "Convert to kilograms by dividing by 1000, before any other arithmetic. 25.0 g = 0.025 kg." },
+  { topic: "collisions", front: "A skater at rest throws a ball. Why does the skater move slower than the ball?", back: "They carry equal and opposite momentum, but the skater has far more mass — so the same momentum gives a much smaller velocity." },
+  { topic: "collisions", front: "What units does a velocity answer carry?", back: "m/s, or cm/s if the problem used cm/s. Never kg·m/s — that is momentum." }
 ];
 
 /* ===========================================================================
@@ -2590,5 +2913,342 @@ const QUESTIONS = [
     ],
     answer: 1,
     why: "An orbiting object is constantly falling toward Earth, but its sideways speed means it keeps missing. An orbit is a projectile that never lands."
+  },
+
+  /* ---------------- Impulse ---------------- */
+  {
+    topic: "impulse",
+    q: "Impulse is defined as:",
+    choices: [
+      "Mass multiplied by velocity",
+      "Force multiplied by the time the force acts",
+      "Force divided by time",
+      "The momentum an object loses to friction"
+    ],
+    answer: 1,
+    why: "J = F × t — the product of the force and the time it acts on the body."
+  },
+  {
+    topic: "impulse",
+    q: "What are the two ways the momentum of a moving body can be changed?",
+    choices: [
+      "Change its mass or change its weight",
+      "Change the size of the force, or change how long the force acts",
+      "Change its direction or change its acceleration",
+      "Add friction or remove friction"
+    ],
+    answer: 1,
+    why: "The size of the force can be increased or decreased, and the amount of time the force acts can be increased or decreased. Impulse is the product of the two."
+  },
+  {
+    topic: "impulse",
+    q: "Impulse is always equal to:",
+    choices: [
+      "The object's total momentum",
+      "The change in momentum",
+      "The object's mass",
+      "The force applied"
+    ],
+    answer: 1,
+    why: "Impulse equals the change in momentum. That means a question about impulse and a question about momentum change are the same question in different words."
+  },
+  {
+    topic: "impulse",
+    q: "In what units is impulse measured?",
+    choices: ["N·s", "N", "m/s", "kg"],
+    answer: 0,
+    why: "Newton seconds, because both the force and the time interval matter. N·s works out to the same thing as kg·m/s, the unit of momentum."
+  },
+  {
+    topic: "impulse",
+    q: "Why do N·s and kg·m/s turn out to be the same unit?",
+    choices: [
+      "They are not — they measure different things",
+      "A newton is kg·m/s², so multiplying by seconds leaves kg·m/s",
+      "Because force and momentum are the same quantity",
+      "Because seconds cancel out of both"
+    ],
+    answer: 1,
+    why: "N = kg·m/s². Multiply by s and you get kg·m/s. The units themselves show why impulse equals change in momentum."
+  },
+  {
+    topic: "impulse",
+    q: "A net force of 2000 N pushes a car for 10 seconds. What is the impulse on the car?",
+    choices: ["200 N·s", "2010 N·s", "20,000 N·s", "20,000 N"],
+    answer: 2,
+    why: "J = F × t = 2000 × 10 = 20,000 N·s. The unit is N·s, not N — impulse is not a force."
+  },
+  {
+    topic: "impulse",
+    q: "That same car experiences an impulse of 20,000 N·s. What is its change in momentum?",
+    choices: ["20,000 kg·m/s", "2000 kg·m/s", "200 kg·m/s", "You need the mass to know"],
+    answer: 0,
+    why: "Impulse IS the change in momentum, so the number is identical — 20,000 kg·m/s. No extra calculation and no mass needed."
+  },
+  {
+    topic: "impulse",
+    q: "A 1000 kg car is pushed by a net force of 2000 N. What acceleration does it experience?",
+    choices: ["2 m/s", "2 m/s²", "2000 m/s²", "0.5 m/s²"],
+    answer: 1,
+    why: "a = F ÷ m = 2000 ÷ 1000 = 2 m/s². Note the unit is m/s², not m/s — it is an acceleration, not a speed."
+  },
+  {
+    topic: "impulse",
+    q: "A car cruises at a constant velocity. What is the impulse on it during that time?",
+    choices: ["Equal to its momentum", "Zero", "Equal to its weight", "It increases steadily"],
+    answer: 1,
+    why: "Constant velocity means momentum is not changing, and impulse equals change in momentum. No change, no impulse."
+  },
+  {
+    topic: "impulse",
+    q: "A car with 20,000 kg·m/s of momentum brakes to rest in 4 seconds. What average force stopped it?",
+    choices: ["−80,000 N", "−5000 N", "−2000 N", "−20,000 N"],
+    answer: 1,
+    why: "F = J ÷ t = −20,000 ÷ 4 = −5000 N. Negative because it opposes the motion — and larger than the 2000 N that got the car moving, because the stop took less time."
+  },
+  {
+    topic: "impulse",
+    q: "A 0.80 kg soccer ball experiences an impulse of 25 N·s. What is its change in momentum?",
+    choices: ["20 kg·m/s", "25 kg·m/s", "31.25 kg·m/s", "0.032 kg·m/s"],
+    answer: 1,
+    why: "No calculation needed — impulse is the change in momentum, so the answer is 25 kg·m/s. The 0.80 kg mass is a distractor put there on purpose."
+  },
+  {
+    topic: "impulse",
+    q: "A force of 800 N changes an 80 kg fullback's velocity by 10 m/s. What impulse did he experience?",
+    choices: ["80 N·s", "800 N·s", "8000 N·s", "10 N·s"],
+    answer: 1,
+    why: "Impulse equals momentum change: m · Δv = 80 × 10 = 800 N·s. The 800 N force isn't needed, and it matching the answer is a coincidence."
+  },
+  {
+    topic: "impulse",
+    q: "A 1200 kg car slows from 25 m/s to 10 m/s over 5.0 seconds. What force did it experience?",
+    choices: ["−3600 N", "−6000 N", "−18,000 N", "−2400 N"],
+    answer: 0,
+    why: "Δv = 10 − 25 = −15 m/s. Δp = 1200 × −15 = −18,000 kg·m/s. F = −18,000 ÷ 5 = −3600 N. Subtract final minus initial, in that order."
+  },
+  {
+    topic: "impulse",
+    q: "A 90 kg tight end moving at 9.0 m/s encounters a 400 N·s impulse. What is his velocity change?",
+    choices: ["4.44 m/s", "36,000 m/s", "0.225 m/s", "13.4 m/s"],
+    answer: 0,
+    why: "Δv = J ÷ m = 400 ÷ 90 = 4.44 m/s. His starting speed of 9.0 m/s is a distractor — the question asks for the change, not the final speed."
+  },
+  {
+    topic: "impulse",
+    q: "A 0.10 kg hockey puck goes from 40 m/s to 0 in 0.025 seconds. What force did it experience?",
+    choices: ["−4 N", "−160 N", "−1.6 N", "−400 N"],
+    answer: 1,
+    why: "Δp = 0.10 × (0 − 40) = −4 kg·m/s. F = −4 ÷ 0.025 = −160 N. A light puck produces a large force because the time is so short."
+  },
+  {
+    topic: "impulse",
+    q: "A 0.10 kg puck at rest gets +20 N for 0.2 s, then 0.4 N of resistance for 2.0 s, then +24 N for 0.05 s. What is its final velocity?",
+    choices: ["52 m/s", "44 m/s", "4.4 m/s", "40 m/s"],
+    answer: 1,
+    why: "Add the impulses, making the resistance negative: (20 × 0.2) − (0.4 × 2.0) + (24 × 0.05) = 4 − 0.8 + 1.2 = 4.4 N·s. Then v = 4.4 ÷ 0.10 = 44 m/s. Leaving the resistance out altogether gives 52, and forgetting to divide by the mass gives 4.4."
+  },
+  {
+    topic: "impulse",
+    q: "Which of these is an example of impulse?",
+    choices: [
+      "A book resting on a table",
+      "A golf club striking a golf ball",
+      "A planet orbiting the sun",
+      "An object floating in space"
+    ],
+    answer: 1,
+    why: "A force applied over a stretch of time to change momentum. The sheet also lists gunpowder accelerating a bullet, a bow string accelerating an arrow, and rocket engines accelerating a shuttle."
+  },
+  {
+    topic: "impulse",
+    q: "When a rocket expels gas, the force the expelled gas applies back on the rocket is called:",
+    choices: ["impulse", "thrust", "momentum", "friction"],
+    answer: 1,
+    why: "Thrust. The rocket pushes the gas one way and the gas pushes the rocket the other way, equal in magnitude and opposite in direction — Newton's third law."
+  },
+
+  /* ---------------- Collision Problems ---------------- */
+  {
+    topic: "collisions",
+    q: "In a collision between two objects in an isolated system, the total momentum of the two objects before the collision is:",
+    choices: [
+      "Always greater than afterwards",
+      "Equal to the total momentum afterwards",
+      "Always less than afterwards",
+      "Unrelated to the momentum afterwards"
+    ],
+    answer: 1,
+    why: "Total momentum before equals total momentum after. What one object loses, the other gains — there are no exceptions to this law."
+  },
+  {
+    topic: "collisions",
+    q: "Two objects stick together after colliding. How do you write the momentum afterwards?",
+    choices: [
+      "As two separate terms with different velocities",
+      "As one term: (m₁ + m₂) × v",
+      "As zero, since they stopped",
+      "As m₁ × v₁ only"
+    ],
+    answer: 1,
+    why: "Sticking together means one combined object with one velocity, so the right-hand side is a single term using the combined mass."
+  },
+  {
+    topic: "collisions",
+    q: "A 13,500 kg freight car at 4.5 m/s couples with a 25,000 kg car at rest. What is their speed afterwards?",
+    choices: ["4.5 m/s", "1.58 m/s", "2.43 m/s", "0.63 m/s"],
+    answer: 1,
+    why: "p = 13,500 × 4.5 = 60,750 kg·m/s. Combined mass = 38,500 kg. v = 60,750 ÷ 38,500 = 1.58 m/s."
+  },
+  {
+    topic: "collisions",
+    q: "A 40 kg girl skating at 3.5 m/s is caught by a 65 kg friend standing still. How fast do they move together?",
+    choices: ["3.5 m/s", "1.33 m/s", "2.15 m/s", "0.75 m/s"],
+    answer: 1,
+    why: "p = 40 × 3.5 = 140 kg·m/s. Combined mass = 105 kg. v = 140 ÷ 105 = 1.33 m/s."
+  },
+  {
+    topic: "collisions",
+    q: "A 0.01 kg bullet at 700 m/s embeds in a 0.95 kg block at rest. How fast does the block move afterwards?",
+    choices: ["700 m/s", "7.29 m/s", "7 m/s", "0.96 m/s"],
+    answer: 1,
+    why: "p = 0.01 × 700 = 7 kg·m/s. Combined mass = 0.96 kg. v = 7 ÷ 0.96 = 7.29 m/s. Don't forget to include the bullet's mass in the combined total."
+  },
+  {
+    topic: "collisions",
+    q: "A 0.150 kg baseball at 45.0 m/s is caught by a 0.250 kg mitt at rest. What is their velocity afterwards?",
+    choices: ["45.0 m/s", "16.9 m/s", "27.0 m/s", "6.75 m/s"],
+    answer: 1,
+    why: "p = 0.150 × 45.0 = 6.75 kg·m/s. Combined mass = 0.400 kg. v = 6.75 ÷ 0.400 = 16.9 m/s."
+  },
+  {
+    topic: "collisions",
+    q: "A 3000 kg truck at 10 m/s hits a parked 1000 kg car, setting it moving at 15 m/s. How fast is the truck afterwards?",
+    choices: ["10 m/s", "5 m/s", "15 m/s", "7.5 m/s"],
+    answer: 1,
+    why: "Before: 30,000 kg·m/s. The car takes 1000 × 15 = 15,000, leaving 15,000 for the truck. v = 15,000 ÷ 3000 = 5 m/s."
+  },
+  {
+    topic: "collisions",
+    q: "A 0.015 kg bullet at 500 m/s passes through a 1.5 kg block and exits at 400 m/s. How fast does the block move?",
+    choices: ["100 m/s", "1 m/s", "5 m/s", "0.1 m/s"],
+    answer: 1,
+    why: "Before: 0.015 × 500 = 7.5. Bullet after: 0.015 × 400 = 6. The block gets 7.5 − 6 = 1.5 kg·m/s, so v = 1.5 ÷ 1.5 = 1 m/s."
+  },
+  {
+    topic: "collisions",
+    q: "A 0.5 kg cart at 129 cm/s hits a 1.5 kg cart at rest and REBOUNDS at 45 cm/s. What is the second cart's speed?",
+    choices: ["28 cm/s", "58 cm/s", "43 cm/s", "84 cm/s"],
+    answer: 1,
+    why: "Rebounding means the velocity reverses, so it is −45, not 45. Before: 64.5. After: −22.5 + 1.5v = 64.5, so 1.5v = 87 and v = 58 cm/s. Using +45 gives 28 and loses the problem."
+  },
+  {
+    topic: "collisions",
+    q: "What does the word \"rebounds\" tell you about an object's velocity after a collision?",
+    choices: [
+      "It is zero",
+      "It is negative, because the object reversed direction",
+      "It is unchanged",
+      "It doubles"
+    ],
+    answer: 1,
+    why: "Rebounding means bouncing back the way it came, so the velocity takes a minus sign. Missing that sign is one of the most common errors in these problems."
+  },
+  {
+    topic: "collisions",
+    q: "A 55 kg skater at rest throws a 3 kg ball at 8 m/s. How fast does the skater move, and which way?",
+    choices: [
+      "8 m/s, same direction as the ball",
+      "0.44 m/s, opposite to the ball",
+      "0.44 m/s, same direction as the ball",
+      "The skater does not move"
+    ],
+    answer: 1,
+    why: "Everything started at rest, so the total momentum is zero and must stay zero. The ball carries 24 kg·m/s one way, so the skater carries 24 the other way: v = 24 ÷ 55 = 0.44 m/s, backwards."
+  },
+  {
+    topic: "collisions",
+    q: "In a push-off where both objects start at rest, what is the total momentum afterwards?",
+    choices: [
+      "Zero — the two momenta are equal and opposite",
+      "Equal to the heavier object's momentum",
+      "Double what it was before",
+      "It depends on which object is pushed"
+    ],
+    answer: 0,
+    why: "It started at zero and must stay zero, so whatever momentum one object gains, the other gains exactly as much in the opposite direction."
+  },
+  {
+    topic: "collisions",
+    q: "A 75 kg fullback runs east at 8 m/s into a 100 kg lineman running west at 4 m/s. They stick. What is their velocity?",
+    choices: ["5.71 m/s east", "1.14 m/s east", "1.14 m/s west", "0.57 m/s east"],
+    answer: 1,
+    why: "Taking east as positive: 600 + (−400) = 200 kg·m/s, not 1000. Combined mass 175 kg, so v = 200 ÷ 175 = 1.14 m/s east. Adding both as positive gives 5.71 and is the trap."
+  },
+  {
+    topic: "collisions",
+    q: "A 3000 kg truck at 5 km/hr rightward hits a 1000 kg car at 10 km/hr leftward, and they stick. What is their velocity?",
+    choices: ["6.25 km/hr rightward", "1.25 km/hr rightward", "1.25 km/hr leftward", "2.5 km/hr rightward"],
+    answer: 1,
+    why: "15,000 + (−10,000) = 5000 kg·km/hr. Combined mass 4000 kg. v = 1.25 km/hr. It is positive, so the pair moves rightward — the truck's momentum won."
+  },
+  {
+    topic: "collisions",
+    q: "In a head-on collision, what must you do with one of the velocities?",
+    choices: [
+      "Double it",
+      "Make it negative, because the object moves the opposite way",
+      "Ignore it",
+      "Convert it to momentum first"
+    ],
+    answer: 1,
+    why: "Pick a positive direction and give anything moving the other way a minus sign. Then add the momenta — the minus sign does the subtracting for you."
+  },
+  {
+    topic: "collisions",
+    q: "A 25.0 gram bullet is used in a momentum problem. What is the very first thing you should do?",
+    choices: [
+      "Multiply it by the velocity",
+      "Convert it to 0.025 kg",
+      "Convert it to 25,000 kg",
+      "Nothing — grams work fine"
+    ],
+    answer: 1,
+    why: "Convert grams to kilograms by dividing by 1000, before anything else. Leaving it in grams makes every number afterwards wrong by a factor of a thousand."
+  },
+  {
+    topic: "collisions",
+    q: "A 25.0 g bullet embeds in a 2.35 kg melon, and the pair moves off at 3.82 m/s. What was the bullet's entry speed?",
+    choices: ["363 m/s", "9.07 m/s", "3.82 m/s", "359 m/s"],
+    answer: 0,
+    why: "Convert first: 25.0 g = 0.025 kg. Combined mass = 2.375 kg, so momentum after = 2.375 × 3.82 = 9.0725 kg·m/s. All of it came from the bullet: 9.0725 ÷ 0.025 = 363 m/s."
+  },
+  {
+    topic: "collisions",
+    q: "A 25.0 g bullet enters a 2.35 kg melon at 217 m/s and exits at 109 m/s. How fast does the melon move?",
+    choices: ["108 m/s", "1.15 m/s", "2.31 m/s", "0.87 m/s"],
+    answer: 1,
+    why: "Before: 0.025 × 217 = 5.425. Bullet after: 0.025 × 109 = 2.725. The melon gets 2.7 kg·m/s, so v = 2.7 ÷ 2.35 = 1.15 m/s."
+  },
+  {
+    topic: "collisions",
+    q: "A 0.5 kg cart at 92.8 cm/s rightward meets a 1.5 kg cart at 21.6 cm/s leftward. They stick. What is their velocity?",
+    choices: ["39.4 cm/s rightward", "7 cm/s rightward", "7 cm/s leftward", "14 cm/s rightward"],
+    answer: 1,
+    why: "46.4 + (−32.4) = 14.0 kg·cm/s. Combined mass 2.0 kg, so v = 7 cm/s rightward. Note the answer stays in cm/s because the problem was given in cm/s."
+  },
+  {
+    topic: "collisions",
+    q: "Two carts, 3.2 kg at 5.1 m/s and 1.8 kg at 1.4 m/s, both moving right, collide and stick. What is their speed?",
+    choices: ["6.5 m/s", "3.77 m/s", "3.25 m/s", "18.84 m/s"],
+    answer: 1,
+    why: "16.32 + 2.52 = 18.84 kg·m/s. Combined mass 5.0 kg. v = 18.84 ÷ 5.0 = 3.77 m/s. Both move the same way here, so both terms are positive."
+  },
+  {
+    topic: "collisions",
+    q: "You calculate a collision answer of 3.768. What unit should it carry?",
+    choices: ["m/kg", "kg·m/s", "m/s", "N·s"],
+    answer: 2,
+    why: "It is a velocity, so m/s. kg·m/s is momentum, and m/kg is not a unit of anything."
   }
 ];
