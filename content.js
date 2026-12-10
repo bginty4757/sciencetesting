@@ -1051,6 +1051,54 @@ const TOPICS = [
         }
       },
       {
+        heading: "Where the formula comes from",
+        body: [
+          "The sheet builds the impulse relationship out of two things you already know, and it is worth following once so the formula stops looking arbitrary.",
+          "Start with force = mass × acceleration. Acceleration is change in velocity ÷ change in time. Substitute the second into the first and you get force = mass × (change in velocity ÷ change in time).",
+          "Multiply both sides by the change in time and the time cancels on the right: force × change in time = mass × change in velocity. The left side is impulse. The right side is change in momentum, since momentum is mass × velocity.",
+          "So impulse = change in momentum is not a separate rule to memorize. It is F = ma rearranged."
+        ],
+        numbered: {
+          label: "The chain, line by line",
+          items: [
+            { head: "Force = mass × acceleration", text: "Newton's second law." },
+            { head: "Acceleration = change in velocity ÷ change in time", text: "The definition of acceleration." },
+            { head: "Therefore force = mass × change in velocity ÷ change in time", text: "Substituting the second into the first." },
+            { head: "So force × change in time = mass × change in velocity", text: "Multiply both sides by time." },
+            { head: "That is: impulse = change in momentum", text: "Because force × time is impulse and mass × velocity is momentum." }
+          ]
+        },
+        callout: "Impulse = change in momentum is just F = ma with the time moved across."
+      },
+      {
+        heading: "The worked example from the sheet",
+        body: [
+          "A 3 kg box is pushed with a force of 15 N for 5 seconds. Find the impulse.",
+          "Impulse = force × time interval = 15 N × 5 s = 75 N·s.",
+          "Notice the mass was not needed. Impulse only asks for force and time. The 3 kg matters if you then want the velocity change: Δv = J ÷ m = 75 ÷ 3 = 25 m/s."
+        ],
+        callout: "Impulse needs force and time. Mass only enters when you want the velocity change."
+      },
+      {
+        heading: "Force-time graphs",
+        body: [
+          "A force vs. time graph shows force on the y-axis and time on the x-axis — for example, the force applied to a shopping cart over time as it is pushed across the supermarket.",
+          "On this kind of graph the slope is not what matters. The area is. The area under a force-time graph is force multiplied by time, which is impulse. So the area under the curve tells you how much the momentum changed.",
+          "If the force is constant the area is a rectangle, so you multiply height by width: a steady 15 N for 5 seconds gives an area of 75 N·s. If the force ramps up in a straight line from zero the area is a triangle, so you take half the base times the height: a force climbing from 0 to 20 N over 4 seconds gives ½ × 4 × 20 = 40 N·s.",
+          "Impulse is also a vector quantity, having both magnitude and direction, and it points the same direction as the applied net force."
+        ],
+        list: {
+          label: "Reading the graph",
+          items: [
+            "The y-axis is force, the x-axis is time.",
+            "The slope means nothing here — don't calculate it.",
+            "Area = impulse = change in momentum.",
+            "Constant force: area of a rectangle. Ramping force: area of a triangle."
+          ]
+        },
+        callout: "On a force-time graph, the area under the line is the impulse."
+      },
+      {
         heading: "Thrust",
         body: [
           "A system with variable mass is one that throws part of itself away — a rocket burning fuel is the standard example.",
@@ -1171,6 +1219,289 @@ const TOPICS = [
           ]
         },
         callout: "Convert grams to kilograms first, before any other arithmetic."
+      }
+    ]
+  },
+
+  /* ---------------------------------------------------------------- */
+  {
+    id: "fbd",
+    title: "Free Body Diagrams",
+    blurb: "Drawing every force on an object — and reading the net force off the picture.",
+    sections: [
+      {
+        heading: "What a free body diagram is",
+        body: [
+          "Free body diagrams are simplified representations of an object in a problem, showing the force vectors acting on it. The body is \"free\" because the diagram shows it without its surroundings — everything else in the problem is stripped away, which removes information you don't need.",
+          "The object is drawn as a box. Each force is an arrow drawn from the centre of the box outward in the direction the force acts. The size of the arrow reflects the relative magnitude of the force, and each arrow is labelled with the type of force it is.",
+          "There is no rule about how many arrows a diagram has. It might be one, two, three or four. The only rule is to show every force acting on that object, and nothing else."
+        ],
+        terms: [
+          { term: "Free body diagram", def: "A drawing of an object as a box, with a labelled arrow for every force acting on it." }
+        ],
+        diagram: "friction",
+        callout: "Draw only the forces acting ON the object. Everything else comes off the page."
+      },
+      {
+        heading: "The seven types of force",
+        body: [
+          "A force is a push or pull acting upon an object as a result of its interaction with another object. These are the ones the sheet names, each with the symbol used to label it on a diagram."
+        ],
+        numbered: {
+          label: "Know the symbol and the direction",
+          items: [
+            { head: "Applied force (F_app)", text: "A force applied to an object by a person or another object. Pushing a desk across the room is an applied force on the desk." },
+            { head: "Gravity force (F_grav)", text: "The force with which the Earth attracts an object toward itself — its weight. Always directed downward toward the centre of the earth. F_grav = mass × 9.81 m/s²." },
+            { head: "Normal force (F_norm)", text: "The support force exerted on an object in contact with another stable object. Always perpendicular to the surface — upward from a floor, sideways from a wall." },
+            { head: "Friction force (F_frict)", text: "Exerted by a surface as an object moves across it or tries to. It opposes the motion, so it points opposite the direction of movement. Comes in sliding and static varieties." },
+            { head: "Air resistance (F_air)", text: "A special kind of frictional force acting on objects travelling through the air. Often ignored because it is small, but noticeable at high speeds or for large surface areas." },
+            { head: "Tension force (F_tens)", text: "Transmitted through a string, rope, cable or wire when it is pulled tight. Directed along the length of the wire, pulling equally on the objects at both ends." },
+            { head: "Spring force (F_spring)", text: "Exerted by a compressed or stretched spring. It always acts to restore the spring to its resting position." }
+          ]
+        },
+        callout: "Gravity always points down. Normal force is always perpendicular to the surface. Friction always opposes the motion."
+      },
+      {
+        heading: "Finding the net force",
+        body: [
+          "Once the diagram is drawn, the net force is just arithmetic on the arrows. Forces in opposite directions subtract; forces in the same direction add.",
+          "Do the vertical direction and the horizontal direction separately. Up against down, then left against right. They don't interfere with each other.",
+          "If the up and down forces are equal they cancel, and the same for left and right. An object with everything cancelling has a net force of zero, which by the first law means its motion does not change.",
+          "The sheet's four situations work out to a net force of 0 N; 900 N upward; 60 N leftward; and 30 N rightward. Check your arithmetic against those."
+        ],
+        numbered: {
+          label: "The method",
+          items: [
+            { head: "Draw every force as a labelled arrow.", text: "Gravity down, normal perpendicular to the surface, friction opposing the motion, and any applied or tension forces." },
+            { head: "Handle vertical and horizontal separately.", text: "Up minus down, then right minus left." },
+            { head: "Subtract opposites, add same directions.", text: "Equal and opposite forces cancel to zero." },
+            { head: "Give the answer a direction.", text: "\"60 N\" is incomplete. \"60 N left\" is the answer." }
+          ]
+        },
+        callout: "Vertical and horizontal are separate problems. Solve each on its own."
+      },
+      {
+        heading: "Working backwards to an unknown force",
+        body: [
+          "Some problems give you the net force and leave one of the individual forces blank. Set it up the same way and solve for the missing arrow.",
+          "If a box has 300 N pushing right, an unknown friction force pushing left, and a net force of 60 N to the left, then the leftward force must exceed the rightward by 60 N — so friction is 360 N.",
+          "Work in the direction the net force points. If the net force is zero, the opposing forces must be equal, which usually gives you the answer in one step."
+        ],
+        callout: "Net force of zero means the opposing forces are equal. That is often the whole problem."
+      },
+      {
+        heading: "Spotting a net force on a velocity-time graph",
+        body: [
+          "A net force causes an acceleration, and acceleration is a change in velocity. So a velocity-time graph tells you whether a net force exists without any numbers at all.",
+          "A flat horizontal line means the velocity is not changing, so there is no acceleration and therefore no net force. A line sloping up means the object is speeding up, and a line sloping down means it is slowing down — both are accelerations, so both mean a net force is acting.",
+          "The key realisation is that a moving object does not need a net force to keep moving. Constant velocity and zero net force go together, which is the first law again."
+        ],
+        compare: {
+          left: { label: "No net force", points: ["Flat horizontal line", "Velocity is constant", "No acceleration", "Could be at rest or cruising"] },
+          right: { label: "Net force acting", points: ["Line slopes up or down", "Velocity is changing", "There is acceleration", "Speeding up or slowing down"] }
+        },
+        callout: "Flat line, no net force. Any slope at all, there is one."
+      }
+    ]
+  },
+
+  /* ---------------------------------------------------------------- */
+  {
+    id: "projectile",
+    title: "Projectile & Circular Motion",
+    blurb: "Curved paths — why a thrown ball arcs, and why a car slides off an icy bend.",
+    sections: [
+      {
+        heading: "Projectiles",
+        body: [
+          "Nearly all the motion so far has been in a straight line, but that is not the only kind of motion. Skateboarders wheel around in circles, cars go around hairpin curves, and rockets shoot into the air and curve back to Earth.",
+          "If you have ever played darts, thrown a ball, or shot an arrow from a bow, you have probably noticed that it doesn't travel in a straight line. It starts off straight, then curves downward. This is why dart players and archers learn to aim above the target they are trying to hit.",
+          "Anything that is thrown or shot through the air is called a projectile. Because of Earth's gravitational pull and their own inertia, projectiles follow a curved path."
+        ],
+        terms: [
+          { term: "Projectile", def: "Anything thrown or shot through the air." }
+        ]
+      },
+      {
+        heading: "Why the path curves",
+        body: [
+          "When you throw a ball, the force from your hand makes the ball move forward. Suppose it gives the ball a straight line trajectory — motion parallel to Earth's surface. Once you let go of the ball, no other force moves it forward, so it does not accelerate in the horizontal direction. Its horizontal velocity is constant.",
+          "But when you let go, something else happens as well. Gravity starts pulling it downward, giving it vertical motion — motion perpendicular to Earth's surface. Gravity makes the ball accelerate downward. So the ball now has constant horizontal velocity but increasing vertical velocity.",
+          "Gravity is an unbalanced force acting on the ball, changing the direction of its path from forward to forward-and-downward. The result is a curved path known as a parabolic trajectory, or arc.",
+          "The ball's horizontal and vertical motions are completely independent of each other. That independence is the single most important idea in this unit."
+        ],
+        terms: [
+          { term: "Parabolic trajectory", def: "The curved arc a projectile follows, produced by constant horizontal velocity combined with downward acceleration." }
+        ],
+        compare: {
+          left: { label: "Horizontal motion", points: ["No force acts horizontally", "Velocity stays constant", "No acceleration", "Covers equal distances in equal times"] },
+          right: { label: "Vertical motion", points: ["Gravity acts downward", "Velocity increases", "Accelerates at 9.81 m/s²", "Falls further each second"] }
+        },
+        callout: "Constant sideways, accelerating downward. Together they make the arc."
+      },
+      {
+        heading: "The experiment that proves it",
+        body: [
+          "If you throw a ball horizontally from shoulder height, will it take longer to hit the ground than a ball you simply drop from the same height?",
+          "Surprisingly, the answer is no. Both hit the ground at the same time.",
+          "If two cannon balls are released at the same time, gravity causes both to accelerate downward at the same rate. Therefore both have the same vertical acceleration due to gravity, 9.81 m/s², regardless of their horizontal velocity.",
+          "The thrown ball travels much further, but it does not stay in the air any longer. Its sideways motion has no effect at all on how fast it falls — which is exactly what it means to say the two motions are independent."
+        ],
+        callout: "Thrown sideways or simply dropped, they land together. Sideways speed doesn't slow the fall."
+      },
+      {
+        heading: "Moving in circles",
+        body: [
+          "Acceleration is a change in velocity, and that change may be a change in speed, a change in direction, or both. This is the part people forget: changing direction counts as accelerating, even at constant speed.",
+          "Picture a bicycle moving at a constant speed along the straightaway of an oval track. Because the speed is constant in a straight line, the bicycle is not accelerating — speed and direction are not changing.",
+          "When it enters a curve, it accelerates, because the direction of its velocity changes. The acceleration points toward the centre of the curve, and acceleration toward the centre of a curved path is called centripetal acceleration. The word centripetal means \"toward the centre\".",
+          "For the bicycle to be accelerating, some unbalanced force must act on it in a direction toward the centre of the curve. That force is a centripetal force — a force that causes a moving object to move in a curved or circular path."
+        ],
+        terms: [
+          { term: "Centripetal acceleration", def: "Acceleration directed toward the centre of a curved path. Centripetal means \"toward the centre\"." },
+          { term: "Centripetal force", def: "A force that causes a moving object to move in a curved or circular path." }
+        ],
+        callout: "Changing direction is accelerating, even when the speed never changes."
+      },
+      {
+        heading: "Cars on curves",
+        body: [
+          "When a car rounds a sharp curve on a highway, the centripetal force is the friction between the tires and the road surface. Friction is what pulls the car toward the centre of the curve and keeps it turning.",
+          "But if the road is icy or wet and the tires lose their grip, the centripetal force may not be enough to overcome the car's own inertia. The car would then not be able to follow the curve of the road and would shoot off the road in a straight line, in the direction it was travelling from the spot where it lost traction.",
+          "Notice what the car does when the force disappears: it goes straight. That is the first law. An object in motion keeps moving in the same direction unless an unbalanced force changes it, and on ice there is no longer a force to do the changing."
+        ],
+        callout: "Lose the centripetal force and the object doesn't curve outward — it goes straight."
+      },
+      {
+        heading: "Weightlessness revisited",
+        body: [
+          "We have all seen pictures of astronauts floating inside the space station with equipment suspended in midair beside them. They are experiencing weightlessness.",
+          "But to be truly weightless, the astronauts would have to be free from the effects of gravity. Orbiting between 370 and 460 kilometres above Earth and travelling at roughly 27,500 km/hr, the astronauts and everything inside still respond to those effects. In fact, gravity is what keeps the shuttle in orbit.",
+          "So what does it really mean to be weightless? Think about how the weight of an object is measured. When you place an object on a scale, gravity causes the object to push down on the scale — the action force. In return, the scale pushes back on the object with a force that is equal and opposite — the reaction force. The dial on the scale measures the amount of upward force needed to offset gravity.",
+          "Now suppose the scale is falling, pulled downward by gravity at the same rate (9.81 m/s²) as the object being weighed. The scale could not push back on the object and the dial would read zero. The object would seem to be weightless. This is what is happening on the space station: everything in it, astronauts included, is falling toward Earth at exactly the same rate of acceleration. When an object is influenced only by gravity it is said to be falling freely, or in free fall. The orbiting space station and everything in it are in free fall around Earth."
+        ],
+        terms: [
+          { term: "Free fall", def: "When an object is influenced only by gravity. Everything falls at the same rate, so nothing pushes back — which is what feels like weightlessness." }
+        ],
+        callout: "A scale falling as fast as you reads zero. That is weightlessness — free fall, not the absence of gravity."
+      }
+    ]
+  },
+
+  /* ---------------------------------------------------------------- */
+  {
+    id: "motion-practice",
+    title: "Motion Practice Problems",
+    blurb: "The big practice set worked through, sorted by the formula each problem needs.",
+    sections: [
+      {
+        heading: "Pick the formula first",
+        body: [
+          "The practice set mixes speed, acceleration, force, weight and falling-object problems together on purpose, so the first job on every question is working out which formula it wants. Sort it before you touch the numbers.",
+          "Nearly every problem here is one of five formulas, and the giveaway is which units appear in the question."
+        ],
+        numbered: {
+          label: "Five formulas, and how to spot them",
+          items: [
+            { head: "speed = distance ÷ time", text: "The question gives you a distance and a time, or asks \"how fast\" or \"how long\"." },
+            { head: "acceleration = change in velocity ÷ time", text: "Two different speeds, or a start and a finish, with a time between them." },
+            { head: "F = m · a", text: "A mass in kilograms and an acceleration in m/s². Rearrange to m = F ÷ a or a = F ÷ m depending on what is missing." },
+            { head: "W = m · 9.81", text: "The question mentions weight, or gives a mass and asks for newtons — and gives no acceleration of its own." },
+            { head: "d = ½ · 9.81 · t²  and  v = 9.81 · t", text: "Something is dropped or falls. Distance needs the squared one; speed needs the simple one." }
+          ]
+        },
+        callout: "Decide which of the five it is before writing anything down."
+      },
+      {
+        heading: "Force problems",
+        body: [
+          "All of these are F = ma in one of its three arrangements. The only question is which quantity is missing."
+        ],
+        list: {
+          label: "Answers to check against",
+          items: [
+            "3000 kg car at 2 m/s² → F = 6000 N. The unit is newtons, not kilograms.",
+            "10 kg bowling ball at 3 m/s² → F = 30 N.",
+            "1000 kg car at 5 m/s² → F = 5000 N.",
+            "A falling rock producing 147 N → m = 147 ÷ 9.81 = 14.98 kg. Falling, so the acceleration is gravity.",
+            "14,000 N at 5 m/s² → m = 2800 kg.",
+            "0.5 kg softball hit with 25 N → a = 50 m/s².",
+            "2000 kg car producing 5000 N → a = 2.5 m/s².",
+            "Same 5000 N on a lighter 1500 kg car → a = 3.33 m/s². Less mass, more acceleration.",
+            "5000 N but only 2 m/s² because of the hay bale → m = 2500 kg.",
+            "10,000 N on a 500 kg car → a = 20 m/s²."
+          ]
+        },
+        callout: "Force missing: multiply. Mass or acceleration missing: divide."
+      },
+      {
+        heading: "Speed and acceleration problems",
+        body: [
+          "Speed is distance ÷ time. Acceleration is change in velocity ÷ time. The traps here are almost all unit conversions — minutes that need to be seconds, kilometres that need to be metres.",
+          "Convert before you divide, not after."
+        ],
+        list: {
+          label: "Answers to check against",
+          items: [
+            "20 miles in 2 hours → 10 mi/hr.",
+            "0 to 10 m/s in 20 seconds → 0.5 m/s².",
+            "9000 m in 12.12 s → 742.57 m/s.",
+            "528 m in 4 s → 132 m/s.",
+            "350 km at 80 km/hr → 4.375 hours.",
+            "6 m/s for 3 minutes → 3 min is 180 s, so 1080 metres. The answer is a distance, so it is in metres.",
+            "816 km in 10 hours → 81.6 km/hr.",
+            "450 km at 120 m/s → convert to 450,000 m first, then 3750 seconds.",
+            "1000 m in 20 minutes → 1200 s, so 0.833 m/s.",
+            "0.8 m/s to 7 m/s in 15 s → 0.413 m/s².",
+            "1.0 km/s to 1.8 km/s in 0.03 s → the change is 800 m/s, so 26,667 m/s².",
+            "50 mph to 80 mph in 5 s → 6 mph per second.",
+            "0 to 1700 m/s in 25 s → 68 m/s².",
+            "12 m/s to a stop in 36 s → −0.333 m/s². Negative because it is slowing.",
+            "2000 kg truck at 3 m/s² → 6000 N.",
+            "0 to 60 m/s in 8.0 s → 7.5 m/s².",
+            "300 N on a 25 kg object → 12 m/s²."
+          ]
+        },
+        callout: "Minutes to seconds, kilometres to metres — convert first, divide second."
+      },
+      {
+        heading: "Weight problems",
+        body: [
+          "These use W = m · 9.81, sometimes backwards to find a mass from a weight. One of them also converts newtons to pounds, using the figure the sheet gives: 1.00 N = 0.225 pounds.",
+          "A 6000 kg elephant weighs 6000 × 9.81 = 58,860 N, which is 58,860 × 0.225 = about 13,240 pounds.",
+          "A 300 pound (1330 N) football player has a mass of 1330 ÷ 9.81 = 135.6 kg. The question gives you a weight and asks for a mass, so divide.",
+          "The ultralight car at 540 kg compared with a 1450 kg Honda Accord is 910 kg lighter. Expressed as a weight difference that is 910 × 9.81 = about 8930 N."
+        ],
+        callout: "Mass to weight, multiply by 9.81. Weight to mass, divide by it."
+      },
+      {
+        heading: "The two that need more care",
+        body: [
+          "Two problems in the set need a step most of the others don't.",
+          "Sophia, mass 52 kg, feels a net force of 1800 N at the bottom of a roller coaster loop. Her acceleration is 1800 ÷ 52 = 34.6 m/s². Straightforward, but worth doing carefully — the division is awkward and it is easy to land a tenth or two off.",
+          "Natalya, mass 46.8 kg, floats in a skydiving tunnel feeling 521 N of upward air resistance. Here the air resistance is not the only force on her. Her weight is 46.8 × 9.81 = 459 N downward. The net force is 521 − 459 = 62 N upward, so her acceleration is 62 ÷ 46.8 = 1.32 m/s² upward.",
+          "Dividing 521 by 46.8 gives 11.13 m/s², and that is the trap. It treats the air resistance as the only force and forgets that gravity is still pulling her down. Any time a problem gives you one force but the object also has weight, find the net force first."
+        ],
+        callout: "One force given but the object has weight too? Subtract the weight before dividing."
+      },
+      {
+        heading: "Falling object problems",
+        body: [
+          "Two formulas cover these. For how far something falls in a given time, distance = ½ × 9.81 × time². For how fast it is going after a given time, velocity = 9.81 × time.",
+          "The one to be careful with is distance, because the time is squared. Work out t² first, then multiply.",
+          "Luke's shingles dropped from 8.52 m: rearranged, t² = 2 × 8.52 ÷ 9.81 = 1.74, so t = 1.3 seconds.",
+          "To reach 19.6 m/s from rest: t = 19.6 ÷ 9.81 = 2.0 seconds. Falling for 5 seconds covers ½ × 9.81 × 25 = 122.6 metres. After 12 seconds a skydiver is moving at 9.81 × 12 = 117.7 m/s.",
+          "A ball falling 7.0 m takes t = √(2 × 7.0 ÷ 9.81) = 1.2 seconds, and hits the ground at 9.81 × 1.2 = 11.7 m/s."
+        ],
+        numbered: {
+          label: "Which falling formula",
+          items: [
+            { head: "Asked for a distance → d = ½ · 9.81 · t²", text: "Square the time first, then multiply by 4.905." },
+            { head: "Asked for a speed → v = 9.81 · t", text: "Just multiply. A falling object gains 9.81 m/s every second." },
+            { head: "Given a distance, asked for a time → rearrange", text: "t² = 2d ÷ 9.81, then take the square root." }
+          ]
+        },
+        callout: "Distance squares the time. Speed doesn't. That one difference decides the formula."
       }
     ]
   }
@@ -1294,7 +1625,44 @@ const FLASHCARDS = [
   { topic: "collisions", front: "Head-on collision — what do you do with the velocities?", back: "Pick a positive direction and give anything moving the other way a minus sign. Then add; the sign does the subtracting." },
   { topic: "collisions", front: "What is the first thing to do with a mass given in grams?", back: "Convert to kilograms by dividing by 1000, before any other arithmetic. 25.0 g = 0.025 kg." },
   { topic: "collisions", front: "A skater at rest throws a ball. Why does the skater move slower than the ball?", back: "They carry equal and opposite momentum, but the skater has far more mass — so the same momentum gives a much smaller velocity." },
-  { topic: "collisions", front: "What units does a velocity answer carry?", back: "m/s, or cm/s if the problem used cm/s. Never kg·m/s — that is momentum." }
+  { topic: "collisions", front: "What units does a velocity answer carry?", back: "m/s, or cm/s if the problem used cm/s. Never kg·m/s — that is momentum." },
+
+  { topic: "impulse", front: "What does the area under a force-time graph give you?", back: "The impulse, which is the change in momentum. The slope means nothing on this graph — only the area." },
+  { topic: "impulse", front: "Area under a constant-force graph", back: "A rectangle: height × width. A steady 15 N for 5 s gives 75 N·s." },
+  { topic: "impulse", front: "Area under a ramping-force graph", back: "A triangle: ½ × base × height. A force climbing 0 to 20 N over 4 s gives 40 N·s." },
+  { topic: "impulse", front: "Where does impulse = change in momentum come from?", back: "F = ma, with acceleration written as change in velocity ÷ time. Multiply both sides by time and you get F × t = m × Δv." },
+
+  { topic: "fbd", front: "Free body diagram", back: "A drawing of an object as a box with a labelled arrow for every force acting on it, and nothing else." },
+  { topic: "fbd", front: "F_grav", back: "The gravity force — the object's weight, always pointing downward. F_grav = mass × 9.81 m/s²." },
+  { topic: "fbd", front: "F_norm", back: "The normal force — the support force from a surface, always perpendicular to that surface." },
+  { topic: "fbd", front: "F_frict", back: "The friction force from a surface, always opposing the motion." },
+  { topic: "fbd", front: "F_tens", back: "The tension force, transmitted through a rope or wire pulled tight, directed along its length." },
+  { topic: "fbd", front: "F_app and F_air", back: "Applied force (a push or pull from a person or object) and air resistance (friction from travelling through air)." },
+  { topic: "fbd", front: "F_spring", back: "The force from a compressed or stretched spring, always acting to restore it to its resting position." },
+  { topic: "fbd", front: "How do you find net force from a diagram?", back: "Handle vertical and horizontal separately. Subtract opposing forces, add forces in the same direction, and give the answer a direction." },
+  { topic: "fbd", front: "What does a flat line on a velocity-time graph tell you?", back: "Velocity is constant, so there is no acceleration and no net force." },
+  { topic: "fbd", front: "What does any slope on a velocity-time graph tell you?", back: "Velocity is changing, so there is an acceleration and therefore a net force." },
+
+  { topic: "projectile", front: "Projectile", back: "Anything thrown or shot through the air. It follows a curved path because of gravity and its own inertia." },
+  { topic: "projectile", front: "Parabolic trajectory", back: "The arc a projectile follows — constant horizontal velocity combined with downward acceleration." },
+  { topic: "projectile", front: "What happens to a projectile's horizontal velocity?", back: "Nothing. No force acts horizontally once it is released, so the horizontal velocity stays constant." },
+  { topic: "projectile", front: "Drop a ball and throw one sideways at the same time — which lands first?", back: "Neither. They land together. Both accelerate downward at 9.81 m/s² regardless of horizontal velocity." },
+  { topic: "projectile", front: "Why are horizontal and vertical motion independent?", back: "Gravity acts only downward, so it changes the vertical motion and leaves the horizontal motion alone." },
+  { topic: "projectile", front: "Centripetal acceleration", back: "Acceleration toward the centre of a curved path. Centripetal means \"toward the centre\"." },
+  { topic: "projectile", front: "Centripetal force", back: "A force that causes a moving object to move in a curved or circular path." },
+  { topic: "projectile", front: "Can an object accelerate at constant speed?", back: "Yes — changing direction is a change in velocity, so going around a curve at constant speed is accelerating." },
+  { topic: "projectile", front: "What supplies the centripetal force for a car on a curve?", back: "Friction between the tires and the road surface." },
+  { topic: "projectile", front: "What happens when a car hits ice on a curve?", back: "It loses the centripetal force, so it cannot follow the curve and shoots off in a straight line — the first law." },
+  { topic: "projectile", front: "Free fall", back: "When an object is influenced only by gravity. Everything falls at the same rate, so nothing pushes back." },
+  { topic: "projectile", front: "Why does a falling scale read zero?", back: "It is falling at the same 9.81 m/s² as the object on it, so it cannot push back. That reading of zero is what weightlessness is." },
+
+  { topic: "motion-practice", front: "Which formula: given a distance and a time?", back: "speed = distance ÷ time." },
+  { topic: "motion-practice", front: "Which formula: given two speeds and a time?", back: "acceleration = change in velocity ÷ time." },
+  { topic: "motion-practice", front: "Which formula: something is dropped and you want the distance?", back: "d = ½ × 9.81 × t². Square the time first." },
+  { topic: "motion-practice", front: "Which formula: something is dropped and you want the speed?", back: "v = 9.81 × t. No squaring." },
+  { topic: "motion-practice", front: "Given a distance fallen, how do you find the time?", back: "Rearrange: t² = 2d ÷ 9.81, then take the square root." },
+  { topic: "motion-practice", front: "A problem gives one force but the object has weight too — what first?", back: "Find the net force by subtracting the weight, before dividing by the mass." },
+  { topic: "motion-practice", front: "Converting newtons to pounds", back: "1.00 N = 0.225 pounds, the figure the practice sheet gives." }
 ];
 
 /* ===========================================================================
@@ -3250,5 +3618,416 @@ const QUESTIONS = [
     choices: ["m/kg", "kg·m/s", "m/s", "N·s"],
     answer: 2,
     why: "It is a velocity, so m/s. kg·m/s is momentum, and m/kg is not a unit of anything."
+  },
+
+  /* ---------------- Force-time graphs (impulse) ---------------- */
+  {
+    topic: "impulse",
+    q: "On a force vs. time graph, what does the area under the line represent?",
+    choices: ["The acceleration", "The impulse", "The mass", "The final velocity"],
+    answer: 1,
+    why: "Area is force multiplied by time, which is impulse — and therefore the change in momentum. On this graph the slope means nothing."
+  },
+  {
+    topic: "impulse",
+    q: "A constant force of 15 N acts for 5 seconds. What is the area under the force-time graph?",
+    choices: ["3 N·s", "20 N·s", "75 N·s", "37.5 N·s"],
+    answer: 2,
+    why: "A constant force makes a rectangle, so area = height × width = 15 × 5 = 75 N·s."
+  },
+  {
+    topic: "impulse",
+    q: "A force ramps steadily from 0 to 20 N over 4 seconds. What is the impulse?",
+    choices: ["80 N·s", "40 N·s", "5 N·s", "24 N·s"],
+    answer: 1,
+    why: "A ramping force makes a triangle, so area = ½ × base × height = ½ × 4 × 20 = 40 N·s. Using the full rectangle gives 80 and is the trap."
+  },
+  {
+    topic: "impulse",
+    q: "A 3 kg box is pushed with 15 N for 5 seconds. What is the impulse?",
+    choices: ["75 N·s", "25 N·s", "225 N·s", "45 N·s"],
+    answer: 0,
+    why: "Impulse = force × time = 15 × 5 = 75 N·s. The mass isn't needed for impulse — it only matters if you then want the velocity change, 75 ÷ 3 = 25 m/s."
+  },
+  {
+    topic: "impulse",
+    q: "Where does the relationship \"impulse = change in momentum\" come from?",
+    choices: [
+      "It is a separate law that must be memorized",
+      "From F = ma, with acceleration written as change in velocity ÷ time",
+      "From the law of conservation of momentum",
+      "From Newton's third law"
+    ],
+    answer: 1,
+    why: "Substitute a = Δv ÷ t into F = ma, then multiply both sides by time. The time cancels on the right and you get F × t = m × Δv."
+  },
+
+  /* ---------------- Free Body Diagrams ---------------- */
+  {
+    topic: "fbd",
+    q: "A free body diagram shows:",
+    choices: [
+      "The object and everything around it",
+      "Only the forces acting on the object, drawn as labelled arrows",
+      "The path the object will take",
+      "The object's velocity over time"
+    ],
+    answer: 1,
+    why: "The body is drawn \"free\" of its surroundings — just a box with an arrow for every force acting on it, which removes information you don't need."
+  },
+  {
+    topic: "fbd",
+    q: "In a free body diagram, what does the size of an arrow show?",
+    choices: [
+      "How long the force acts",
+      "The relative magnitude of the force",
+      "The mass of the object",
+      "The object's speed"
+    ],
+    answer: 1,
+    why: "Arrow length reflects relative magnitude, and arrow direction shows which way the force acts."
+  },
+  {
+    topic: "fbd",
+    q: "Which symbol represents the gravity force on a free body diagram?",
+    choices: ["F_norm", "F_grav", "F_app", "F_tens"],
+    answer: 1,
+    why: "F_grav, always drawn pointing downward. It equals mass × 9.81 m/s², which is the object's weight."
+  },
+  {
+    topic: "fbd",
+    q: "The normal force is always directed:",
+    choices: [
+      "Downward",
+      "Perpendicular to the surface",
+      "Opposite the motion",
+      "In the direction of the applied force"
+    ],
+    answer: 1,
+    why: "The normal force is the support force from a surface and is always perpendicular to it — upward from a floor, sideways from a wall."
+  },
+  {
+    topic: "fbd",
+    q: "Which way does the friction force point on a free body diagram?",
+    choices: [
+      "In the direction of motion",
+      "Opposite the direction of motion",
+      "Downward",
+      "Perpendicular to the surface"
+    ],
+    answer: 1,
+    why: "Friction always opposes the motion. The force perpendicular to the surface is the normal force."
+  },
+  {
+    topic: "fbd",
+    q: "A rope pulled tight transmits which force?",
+    choices: ["F_spring", "F_tens", "F_norm", "F_air"],
+    answer: 1,
+    why: "Tension force, directed along the length of the rope and pulling equally on the objects at both ends."
+  },
+  {
+    topic: "fbd",
+    q: "A box has 5 N pushing up and 5 N pulling down. What is the net vertical force?",
+    choices: ["10 N up", "10 N down", "0 N", "5 N down"],
+    answer: 2,
+    why: "Equal and opposite forces cancel, so the net force is zero and the object's motion does not change."
+  },
+  {
+    topic: "fbd",
+    q: "A box has 300 N pushing right and 360 N of friction pushing left. What is the net force?",
+    choices: ["660 N right", "60 N left", "60 N right", "660 N left"],
+    answer: 1,
+    why: "Opposing forces subtract: 360 − 300 = 60 N, and the larger force points left, so the net force is 60 N left. An answer without a direction is incomplete."
+  },
+  {
+    topic: "fbd",
+    q: "When finding net force from a diagram, how should you treat vertical and horizontal forces?",
+    choices: [
+      "Add them all together as one total",
+      "Handle each direction separately",
+      "Ignore the vertical ones",
+      "Multiply them"
+    ],
+    answer: 1,
+    why: "Up against down, then left against right. The two directions are independent and don't interfere with each other."
+  },
+  {
+    topic: "fbd",
+    q: "A velocity-time graph shows a flat horizontal line. What does that tell you?",
+    choices: [
+      "There is a large net force",
+      "There is no net force, because the velocity is not changing",
+      "The object is at rest",
+      "The object is accelerating steadily"
+    ],
+    answer: 1,
+    why: "Constant velocity means no acceleration, which means no net force. Note it does not have to be at rest — it could be cruising at a steady speed."
+  },
+  {
+    topic: "fbd",
+    q: "A velocity-time graph slopes downward. Is there a net force?",
+    choices: [
+      "No — the object is slowing, not speeding up",
+      "Yes — the velocity is changing, so there is an acceleration",
+      "Only if the line reaches zero",
+      "There is not enough information"
+    ],
+    answer: 1,
+    why: "Slowing down is still a change in velocity, so it is an acceleration, so a net force must be acting. Any slope at all means a net force."
+  },
+
+  /* ---------------- Projectile & Circular Motion ---------------- */
+  {
+    topic: "projectile",
+    q: "A projectile is:",
+    choices: [
+      "Any object that moves in a straight line",
+      "Anything thrown or shot through the air",
+      "An object in orbit",
+      "An object at rest"
+    ],
+    answer: 1,
+    why: "Anything thrown or shot through the air. Because of gravity and its own inertia, it follows a curved path."
+  },
+  {
+    topic: "projectile",
+    q: "What happens to a thrown ball's horizontal velocity after it leaves your hand?",
+    choices: [
+      "It decreases steadily",
+      "It stays constant",
+      "It increases",
+      "It reverses"
+    ],
+    answer: 1,
+    why: "Once you let go, no force acts on it horizontally, so there is no horizontal acceleration and the horizontal velocity is constant."
+  },
+  {
+    topic: "projectile",
+    q: "What is the curved path of a projectile called?",
+    choices: ["A circular orbit", "A parabolic trajectory", "A centripetal path", "A straight-line trajectory"],
+    answer: 1,
+    why: "A parabolic trajectory, or arc — constant horizontal velocity combined with downward acceleration from gravity."
+  },
+  {
+    topic: "projectile",
+    q: "One ball is thrown horizontally and another is dropped from the same height at the same moment. Which lands first?",
+    choices: [
+      "The dropped ball, because it travels less distance",
+      "The thrown ball, because it is moving faster",
+      "They land at the same time",
+      "It depends on how hard the ball is thrown"
+    ],
+    answer: 2,
+    why: "They land together. Both accelerate downward at 9.81 m/s² regardless of horizontal velocity, because horizontal and vertical motion are completely independent."
+  },
+  {
+    topic: "projectile",
+    q: "Why are a projectile's horizontal and vertical motions independent?",
+    choices: [
+      "Because gravity acts only downward, so it leaves the horizontal motion alone",
+      "Because the object has no mass horizontally",
+      "Because air resistance cancels the horizontal force",
+      "They are not independent — they affect each other"
+    ],
+    answer: 0,
+    why: "Gravity is a downward force, so it changes the vertical motion and does nothing to the horizontal. That is why throwing a ball sideways doesn't make it fall any slower."
+  },
+  {
+    topic: "projectile",
+    q: "A bicycle travels around a curve at a constant speed. Is it accelerating?",
+    choices: [
+      "No — its speed is not changing",
+      "Yes — its direction is changing, and that is a change in velocity",
+      "Only if it speeds up on the curve",
+      "Only at the very start of the curve"
+    ],
+    answer: 1,
+    why: "Acceleration is a change in velocity, and velocity includes direction. Changing direction is accelerating even when the speed never changes."
+  },
+  {
+    topic: "projectile",
+    q: "What does \"centripetal\" mean?",
+    choices: ["Away from the centre", "Toward the centre", "Around the edge", "Along a straight line"],
+    answer: 1,
+    why: "Toward the centre. Centripetal acceleration points toward the centre of the curved path, and a centripetal force is what causes circular motion."
+  },
+  {
+    topic: "projectile",
+    q: "What provides the centripetal force when a car rounds a curve on a highway?",
+    choices: [
+      "Gravity",
+      "The friction between the tires and the road",
+      "Air resistance",
+      "The car's inertia"
+    ],
+    answer: 1,
+    why: "Friction between the tires and the road surface pulls the car toward the centre of the curve and keeps it turning."
+  },
+  {
+    topic: "projectile",
+    q: "A car hits ice while rounding a curve and loses traction. What happens?",
+    choices: [
+      "It is flung outward away from the centre",
+      "It continues in a straight line in the direction it was travelling",
+      "It stops immediately",
+      "It curves more sharply"
+    ],
+    answer: 1,
+    why: "Without enough centripetal force it cannot follow the curve, so by the first law it keeps moving in a straight line in whatever direction it was going when it lost traction."
+  },
+  {
+    topic: "projectile",
+    q: "Astronauts float inside the space station. Is there gravity there?",
+    choices: [
+      "No — they are beyond gravity's reach",
+      "Yes — gravity is what keeps the station in orbit",
+      "Only a very small amount, which is why they float",
+      "Only when the station passes the moon"
+    ],
+    answer: 1,
+    why: "At 370 to 460 km up, gravity is still acting strongly — in fact gravity is what keeps the shuttle in orbit. They float because everything around them is falling at the same rate."
+  },
+  {
+    topic: "projectile",
+    q: "Why would a bathroom scale read zero if it were falling with you standing on it?",
+    choices: [
+      "Because gravity stops acting during a fall",
+      "Because the scale is falling at the same rate, so it cannot push back on you",
+      "Because your mass becomes zero",
+      "Because the dial breaks"
+    ],
+    answer: 1,
+    why: "A scale measures the upward force needed to offset gravity. If it is falling at 9.81 m/s² alongside you it cannot push back, so the dial reads zero — which is exactly what weightlessness is."
+  },
+  {
+    topic: "projectile",
+    q: "An object is in free fall when:",
+    choices: [
+      "It is influenced only by gravity",
+      "It has reached terminal velocity",
+      "It is beyond Earth's atmosphere",
+      "It is falling faster than 9.81 m/s"
+    ],
+    answer: 0,
+    why: "Free fall means gravity is the only influence. The orbiting space station and everything in it are in free fall around Earth."
+  },
+
+  /* ---------------- Motion Practice Problems ---------------- */
+  {
+    topic: "motion-practice",
+    q: "What net force is required to accelerate a 3000 kg car at 2 m/s²?",
+    choices: ["1500 N", "6000 N", "6000 kg", "29,430 N"],
+    answer: 1,
+    why: "F = ma = 3000 × 2 = 6000 N. The answer is a force, so the unit is newtons — writing 6000 kg loses the mark."
+  },
+  {
+    topic: "motion-practice",
+    q: "What is the mass of a falling rock that produces a force of 147 N?",
+    choices: ["147 kg", "14.98 kg", "1442 kg", "9.81 kg"],
+    answer: 1,
+    why: "It is falling, so the acceleration is gravity: m = F ÷ 9.81 = 147 ÷ 9.81 = 14.98 kg."
+  },
+  {
+    topic: "motion-practice",
+    q: "A 0.5 kg softball hits a glove with a force of 25 N. What is its acceleration?",
+    choices: ["12.5 m/s²", "50 m/s²", "25.5 m/s²", "0.02 m/s²"],
+    answer: 1,
+    why: "a = F ÷ m = 25 ÷ 0.5 = 50 m/s². Dividing by a number smaller than one makes the answer larger."
+  },
+  {
+    topic: "motion-practice",
+    q: "How far will you travel in 3 minutes running at 6 m/s?",
+    choices: ["18 m", "1080 m", "180 m", "1080 N"],
+    answer: 1,
+    why: "Convert first: 3 minutes is 180 seconds. Then 6 × 180 = 1080 metres. The answer is a distance, so metres — not newtons."
+  },
+  {
+    topic: "motion-practice",
+    q: "How many seconds will it take a satellite to travel 450 km at 120 m/s?",
+    choices: ["3.75 s", "3750 s", "54,000 s", "0.27 s"],
+    answer: 1,
+    why: "Convert 450 km to 450,000 m first, then 450,000 ÷ 120 = 3750 seconds. Dividing 450 by 120 without converting gives 3.75 and is the trap."
+  },
+  {
+    topic: "motion-practice",
+    q: "A meteoroid speeds up from 1.0 km/s to 1.8 km/s in 0.03 seconds. What is its acceleration?",
+    choices: ["26.7 m/s²", "26,667 m/s²", "0.8 m/s²", "60 m/s²"],
+    answer: 1,
+    why: "The change is 0.8 km/s, which is 800 m/s. a = 800 ÷ 0.03 = 26,667 m/s². Leaving it in km/s gives 26.7 and is off by a thousand."
+  },
+  {
+    topic: "motion-practice",
+    q: "A ball rolling at 12 m/s comes to a stop in 36 seconds. What is its acceleration?",
+    choices: ["0.333 m/s²", "−0.333 m/s²", "−3 m/s²", "432 m/s²"],
+    answer: 1,
+    why: "a = (0 − 12) ÷ 36 = −0.333 m/s². The minus sign matters — it says the ball is slowing down."
+  },
+  {
+    topic: "motion-practice",
+    q: "A 6000 kg elephant — what is its weight in newtons?",
+    choices: ["6000 N", "58,860 N", "611 N", "13,244 N"],
+    answer: 1,
+    why: "W = m × 9.81 = 6000 × 9.81 = 58,860 N. Converting that to pounds at 0.225 lb per newton gives about 13,240 lb."
+  },
+  {
+    topic: "motion-practice",
+    q: "A football player weighs 1330 N. What is his mass?",
+    choices: ["1330 kg", "135.6 kg", "13,047 kg", "300 kg"],
+    answer: 1,
+    why: "The question gives a weight and asks for a mass, so divide: m = 1330 ÷ 9.81 = 135.6 kg."
+  },
+  {
+    topic: "motion-practice",
+    q: "Sophia has a mass of 52 kg and feels a net force of 1800 N. What is her acceleration?",
+    choices: ["93,600 m/s²", "34.6 m/s²", "0.029 m/s²", "1848 m/s²"],
+    answer: 1,
+    why: "a = F ÷ m = 1800 ÷ 52 = 34.6 m/s². The division is awkward, so it is worth checking — 52 × 34.6 ≈ 1800."
+  },
+  {
+    topic: "motion-practice",
+    q: "Natalya (46.8 kg) floats in a skydiving tunnel with 521 N of upward air resistance. What is her acceleration?",
+    choices: ["11.13 m/s² upward", "1.32 m/s² upward", "9.81 m/s² downward", "521 m/s² upward"],
+    answer: 1,
+    why: "Air resistance isn't the only force — her weight is 46.8 × 9.81 = 459 N down. Net force = 521 − 459 = 62 N up, so a = 62 ÷ 46.8 = 1.32 m/s². Dividing 521 by 46.8 gives 11.13 and forgets gravity."
+  },
+  {
+    topic: "motion-practice",
+    q: "Shingles are dropped from a roof 8.52 m up. How long do they take to reach the ground?",
+    choices: ["0.87 s", "1.3 s", "1.74 s", "4.3 s"],
+    answer: 1,
+    why: "Rearrange d = ½ × 9.81 × t²: t² = 2 × 8.52 ÷ 9.81 = 1.74, so t = √1.74 = 1.3 seconds. Stopping at 1.74 forgets the square root."
+  },
+  {
+    topic: "motion-practice",
+    q: "How far will an object fall in 5 seconds?",
+    choices: ["49.1 m", "122.6 m", "245.3 m", "24.5 m"],
+    answer: 1,
+    why: "d = ½ × 9.81 × t² = ½ × 9.81 × 25 = 122.6 m. Forgetting to square the time gives 24.5."
+  },
+  {
+    topic: "motion-practice",
+    q: "How fast is a skydiver moving after accelerating downward for 12 seconds?",
+    choices: ["117.7 m/s", "706.3 m/s", "9.81 m/s", "58.9 m/s"],
+    answer: 0,
+    why: "v = 9.81 × t = 9.81 × 12 = 117.7 m/s. Speed uses the simple formula — no squaring. Squaring the time here would give 706."
+  },
+  {
+    topic: "motion-practice",
+    q: "A ball falls 7.0 m from a roof. How fast is it going when it lands?",
+    choices: ["1.2 m/s", "11.7 m/s", "68.7 m/s", "7.0 m/s"],
+    answer: 1,
+    why: "First the time: t² = 2 × 7.0 ÷ 9.81, so t = 1.2 s. Then v = 9.81 × 1.2 = 11.7 m/s. The 1.2 is the time, not the speed."
+  },
+  {
+    topic: "motion-practice",
+    q: "A problem asks how far a dropped object falls. Which formula do you need?",
+    choices: [
+      "v = 9.81 × t",
+      "d = ½ × 9.81 × t²",
+      "F = m × a",
+      "W = m × 9.81"
+    ],
+    answer: 1,
+    why: "Distance squares the time. Speed doesn't. That one difference decides which of the two falling formulas you need."
   }
 ];

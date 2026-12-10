@@ -13,8 +13,11 @@ Static site, no build step, no dependencies.
 6. Chapter 4 Review — the review sheets worked through
 7. Newton's Third Law & Momentum
 8. The Law of Gravitation
-9. Impulse — J = F × t
+9. Impulse — J = F × t, force-time graphs
 10. Collision Problems — conservation of momentum calculations
+11. Free Body Diagrams — force types, net force
+12. Projectile & Circular Motion
+13. Motion Practice Problems — the big practice set worked through
 
 The quiz can run across all units (`#/quiz`) or on a single unit
 (`#/quiz?t=<topic id>`), linked from the home page and each study page.
